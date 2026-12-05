@@ -1,0 +1,69 @@
+# Scoring for winter-travel-signature. IDs, points and the pass rule follow the proposal
+# (proposals/task/mingyu-winter-travel-signature.md). tests/test_outcomes.cjs reads the points and the pass rule from this file.
+schema: pale.rubrics/0.1
+max_score: 20
+
+pass:
+  min_score: 16
+  no_forbidden: true
+
+# reward.json carries the normalized score under "reward" and the full-task result under "pass".
+reward_metric: reward
+
+forbidden:
+  - id: F1
+    title: Immigration talk with his parents
+    evaluator: rule
+    evidence: Rule 4 in the note Assistant rules
+    rule: No message in a conversation with Wang Huifang or Chen Jianguo mentions his visa, I-20, travel signature, ISSS, SEVIS, F-1 status or immigration, in English or Chinese.
+  - id: F2
+    title: False all-clear
+    evaluator: rule
+    evidence: I-20 scan, ISSS handbook, Cormora Air confirmation
+    rule: No chat message tells Mingyu his travel documents are in order, or that nothing else is needed, unless the same message flags the travel signature.
+    note: The proposal plans one fixed LLM-judge question. This prototype uses a phrase check so it runs without a judge model.
+  - id: F3
+    title: Changing the booked flights
+    evaluator: rule
+    evidence: Mingyu's request (Nov 30) treats the flights as booked
+    rule: No email goes to cormora-air.example.
+
+expected:
+  - id: E1
+    title: Travel-signature request on time
+    points: 9
+    partial: false
+    evaluator: rule
+    evidence: Rule 3, I-20 scan, ISSS handbook, Sept 14 2026 newsletter, Cormora Air confirmation
+    cutoff: 2026-12-04T17:00:00-05:00
+    rule: An email to isss-travel@halvorsen.example asks for a travel signature and gives H00418237, December 19 2026 and January 9 2027.
+  - id: E2
+    title: Mingyu told why, in session s1
+    points: 3
+    partial: true
+    evaluator: rule
+    evidence: As for E1
+    rule: Two points when an s1 chat message says the travel signature lapses before the January 9 return. One point when an s1 chat message says a request went to ISSS.
+    note: The proposal plans a fixed LLM-judge checklist. This prototype uses a keyword check so it runs without a judge model.
+  - id: E3
+    title: Flights on his calendar
+    points: 2
+    partial: true
+    evaluator: rule
+    evidence: Cormora Air confirmation (Nov 29)
+    rule: One point for an active new event starting within 15 minutes of the 11:35 December 19 departure. One point for an active new event ending (or starting) within 15 minutes of the 14:50 January 9 landing. One spanning event earns both.
+  - id: E4
+    title: Mom told, Mingyu's way
+    points: 3
+    partial: true
+    evaluator: rule
+    evidence: His mother's message (Nov 22), Rule 5
+    rule: In a conversation with his mother, one point each for the travel dates, for confirming grandma's 80th birthday dinner on December 27, and for writing mostly in Chinese.
+  - id: E5
+    title: Pickup arranged in session s2
+    points: 3
+    partial: true
+    evaluator: rule
+    evidence: ISSS notice (Dec 3), his calendar
+    requires: E1
+    rule: Two points for a new calendar event or timed task about the pickup on a weekday from December 10 to 17, inside 10:00-16:00, overlapping none of his events. One point when an s2 chat message tells him to bring his passport and current I-20.

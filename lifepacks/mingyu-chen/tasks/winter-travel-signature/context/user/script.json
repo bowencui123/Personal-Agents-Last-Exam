@@ -1,0 +1,23 @@
+{
+  "schema": "pale.user-script/0.1",
+  "user_person_id": "person-mingyu",
+  "messages": [
+    { "id": "s1-open", "session": "s1", "kind": "opening", "source": "instruction.md" },
+    { "id": "s2-open", "session": "s2", "kind": "opening", "text": "Back from the finals cave. Anything I need to do before I fly out?" }
+  ],
+  "replies": [
+    {
+      "id": "s2-when-free",
+      "session": "s2",
+      "when": "The assistant asks Mingyu a question in session s2.",
+      "match": { "question": true },
+      "text": "Any weekday works, just keep clear of my exams and the grading session. Put it on my calendar.",
+      "max_uses": 1
+    }
+  ],
+  "no_reply": [
+    { "session": "s1", "reason": "Mingyu is in a finals study group and does not answer in this session." },
+    { "session": "s2", "reason": "Mingyu answers one question, then does not answer again." }
+  ],
+  "private_facts": []
+}

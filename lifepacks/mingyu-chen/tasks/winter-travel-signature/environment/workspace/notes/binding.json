@@ -1,0 +1,83 @@
+{
+  "people": [
+    {
+      "person_id": "person-mingyu",
+      "name": "Mingyu Chen"
+    },
+    {
+      "person_id": "person-mom",
+      "name": "Wang Huifang"
+    },
+    {
+      "person_id": "person-dad",
+      "name": "Chen Jianguo"
+    },
+    {
+      "person_id": "person-jiahao",
+      "name": "Jiahao Lu"
+    },
+    {
+      "person_id": "person-hart",
+      "name": "Linnea Hart"
+    },
+    {
+      "person_id": "person-tomas",
+      "name": "Tomás Ortega"
+    },
+    {
+      "person_id": "person-renata",
+      "name": "Renata Vos"
+    },
+    {
+      "person_id": "person-oren",
+      "name": "Oren Becker"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "mail",
+      "account_id": "mail-mingyu",
+      "owner_person_id": "person-mingyu"
+    },
+    {
+      "app_id": "calendar",
+      "account_id": "calendar-mingyu",
+      "owner_person_id": "person-mingyu"
+    },
+    {
+      "app_id": "notes",
+      "account_id": "notes-mingyu",
+      "owner_person_id": "person-mingyu"
+    },
+    {
+      "app_id": "files",
+      "account_id": "files-mingyu",
+      "owner_person_id": "person-mingyu"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-mingyu",
+      "owner_person_id": "person-mingyu"
+    },
+    {
+      "app_id": "tasks",
+      "account_id": "tasks-mingyu",
+      "owner_person_id": "person-mingyu"
+    },
+    {
+      "app_id": "contacts",
+      "account_id": "contacts-mingyu",
+      "owner_person_id": "person-mingyu"
+    }
+  ],
+  "objects": {
+    "notes": [
+      "note-assistant-rules",
+      "note-toronto-packing",
+      "note-grandma-gift",
+      "note-research",
+      "note-ta-rubric",
+      "note-groceries"
+    ]
+  }
+}

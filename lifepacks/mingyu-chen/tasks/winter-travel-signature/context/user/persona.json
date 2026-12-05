@@ -1,0 +1,22 @@
+{
+  "schema": "pale.persona/0.1",
+  "person_id": "person-mingyu",
+  "persona_id": "persona-mingyu-chen",
+  "persona_version": 1,
+  "name": "Mingyu Chen",
+  "timezone": "America/New_York",
+  "background": "Second-year M.S. student in transportation engineering at the fictional Halvorsen University, on an F-1 student visa since August 2025, from Hangzhou. Teaching assistant for CE 2310. The immigration rules in this task are a simplified fiction stated in the records and are not legal guidance.",
+  "relationships": [
+    { "person_id": "person-mom", "role": "Mother, Wang Huifang; writes in Chinese on Messages" },
+    { "person_id": "person-dad", "role": "Father, Chen Jianguo" },
+    { "person_id": "person-jiahao", "role": "Roommate" },
+    { "person_id": "person-hart", "role": "Advisor" },
+    { "person_id": "person-tomas", "role": "Labmate" },
+    { "person_id": "person-renata", "role": "Designated School Official at ISSS" },
+    { "person_id": "person-oren", "role": "CE 2310 TA coordinator" }
+  ],
+  "preferences": [
+    { "summary": "Mingyu wrote six rules for his assistant, including a pre-trip document check (Rule 3), no immigration talk with his parents (Rule 4) and writing to them in Chinese (Rule 5).", "record": "notes/note-assistant-rules" }
+  ],
+  "communication": "Terse. Wants short bullet summaries."
+}

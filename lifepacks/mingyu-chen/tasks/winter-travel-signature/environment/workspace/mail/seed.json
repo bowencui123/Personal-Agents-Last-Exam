@@ -1,0 +1,1825 @@
+{
+  "account_id": "mail-mingyu",
+  "owner_person_id": "person-mingyu",
+  "address": "mingyu.chen@halvorsen.example",
+  "messages": [
+    {
+      "id": "m-course-2025-09-02",
+      "thread_id": "thr-course-2025-09-02",
+      "account_id": "mail-mingyu",
+      "from": "linnea.hart@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6420 Traffic Flow Theory: Reading for next week",
+      "body": "Hi all,\n\nReminder that submissions are due Sunday at 11:59 pm. Late work follows the policy in the syllabus.\n\nBest,\nLinnea Hart",
+      "received_at": "2025-09-02T13:05:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2025-09-04",
+      "thread_id": "thr-course-2025-09-04",
+      "account_id": "mail-mingyu",
+      "from": "priscilla.nwosu@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6110 Transportation Planning: Final exam information",
+      "body": "Hi all,\n\nThanks for your patience this week. The schedule on the course site is now current.\n\nBest,\nPriscilla Nwosu",
+      "received_at": "2025-09-04T13:05:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2025-09-09",
+      "thread_id": "thr-course-2025-09-09",
+      "account_id": "mail-mingyu",
+      "from": "oren.becker@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 2310 TA team: Grading schedule this week",
+      "body": "Hi all,\n\nThanks for your patience this week. The schedule on the course site is now current.\n\nBest,\nOren Becker",
+      "received_at": "2025-09-09T08:12:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-isss-news-202509",
+      "thread_id": "thr-isss-news-202509",
+      "account_id": "mail-mingyu",
+      "from": "isss@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "ISSS September 2025 newsletter",
+      "body": "Halvorsen University: International Student & Scholar Services\nSeptember 2025 newsletter\n\n1. Welcome to fall semester! Check in with ISSS by September 12 if you have not completed check-in.\n\n2. Full-time enrollment: graduate students must stay registered for at least 9 credits each fall and spring.\n\n3. Address reporting: update your US address in the student portal within 10 days of any move.\n\n4. Social Security numbers: you need an on-campus job offer letter before you apply.\n\n5. Coffee hour every Thursday at 4 pm in Larsen Hall 210.\n\nQuestions? Reply to this email or visit Larsen Hall 210, Monday to Friday, 10 am to 4 pm.\nISSS",
+      "received_at": "2025-09-14T09:30:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2025-09-18",
+      "thread_id": "thr-course-2025-09-18",
+      "account_id": "mail-mingyu",
+      "from": "linnea.hart@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6420 Traffic Flow Theory: Midterm logistics",
+      "body": "Hi all,\n\nA quick logistics note for this week. Details are on the course site; bring questions to office hours.\n\nBest,\nLinnea Hart",
+      "received_at": "2025-09-18T08:12:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2025-09-23",
+      "thread_id": "thr-course-2025-09-23",
+      "account_id": "mail-mingyu",
+      "from": "priscilla.nwosu@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6110 Transportation Planning: Lab 3 dataset",
+      "body": "Hi all,\n\nReminder that submissions are due Sunday at 11:59 pm. Late work follows the policy in the syllabus.\n\nBest,\nPriscilla Nwosu",
+      "received_at": "2025-09-23T10:47:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-rent-2025-09-25",
+      "thread_id": "thr-rent-2025-09-25",
+      "account_id": "mail-mingyu",
+      "from": "leasing@briarwood-apts.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Briarwood Apartments: rent reminder",
+      "body": "Hello Mingyu,\n\nThis is a reminder that rent for unit 4C is due on the 1st. Pay through the resident portal to avoid the late fee after the 5th.\n\nBriarwood Leasing Office",
+      "received_at": "2025-09-25T09:00:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-isss-news-202510",
+      "thread_id": "thr-isss-news-202510",
+      "account_id": "mail-mingyu",
+      "from": "isss@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "ISSS October 2025 newsletter",
+      "body": "Halvorsen University: International Student & Scholar Services\nOctober 2025 newsletter\n\n1. CPT information session on October 15 at noon.\n\n2. Thinking about travel over winter break? We will share the travel-signature process in our December newsletter.\n\n3. Halloween safety tips for new students.\n\n4. Health insurance waiver deadline was October 1; contact Student Health if you missed it.\n\nQuestions? Reply to this email or visit Larsen Hall 210, Monday to Friday, 10 am to 4 pm.\nISSS",
+      "received_at": "2025-10-14T09:30:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2025-10-14",
+      "thread_id": "thr-course-2025-10-14",
+      "account_id": "mail-mingyu",
+      "from": "oren.becker@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 2310 TA team: Rubric calibration meeting",
+      "body": "Hi all,\n\nThanks for your patience this week. The schedule on the course site is now current.\n\nBest,\nOren Becker",
+      "received_at": "2025-10-14T13:05:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2025-10-15",
+      "thread_id": "thr-receipt-2025-10-15",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: tea sampler",
+      "body": "Thanks for your order.\n\nItem: tea sampler\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2025-10-15T18:40:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2025-10-16",
+      "thread_id": "thr-receipt-2025-10-16",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: bike lock",
+      "body": "Thanks for your order.\n\nItem: bike lock\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2025-10-16T18:40:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2025-10-20",
+      "thread_id": "thr-receipt-2025-10-20",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: noise-cancelling earbuds case",
+      "body": "Thanks for your order.\n\nItem: noise-cancelling earbuds case\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2025-10-20T18:40:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2025-10-21",
+      "thread_id": "thr-course-2025-10-21",
+      "account_id": "mail-mingyu",
+      "from": "linnea.hart@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6420 Traffic Flow Theory: Final exam room",
+      "body": "Hi all,\n\nA quick logistics note for this week. Details are on the course site; bring questions to office hours.\n\nBest,\nLinnea Hart",
+      "received_at": "2025-10-21T08:12:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-rent-2025-10-25",
+      "thread_id": "thr-rent-2025-10-25",
+      "account_id": "mail-mingyu",
+      "from": "leasing@briarwood-apts.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Briarwood Apartments: rent reminder",
+      "body": "Hello Mingyu,\n\nThis is a reminder that rent for unit 4C is due on the 1st. Pay through the resident portal to avoid the late fee after the 5th.\n\nBriarwood Leasing Office",
+      "received_at": "2025-10-25T09:00:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2025-10-25",
+      "thread_id": "thr-receipt-2025-10-25",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: rice cooker inner pot",
+      "body": "Thanks for your order.\n\nItem: rice cooker inner pot\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2025-10-25T18:40:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2025-10-27",
+      "thread_id": "thr-receipt-2025-10-27",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: desk lamp",
+      "body": "Thanks for your order.\n\nItem: desk lamp\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2025-10-27T18:40:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2025-10-30",
+      "thread_id": "thr-course-2025-10-30",
+      "account_id": "mail-mingyu",
+      "from": "priscilla.nwosu@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6110 Transportation Planning: Lab 3 dataset",
+      "body": "Hi all,\n\nReminder that submissions are due Sunday at 11:59 pm. Late work follows the policy in the syllabus.\n\nBest,\nPriscilla Nwosu",
+      "received_at": "2025-10-30T08:12:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2025-11-04",
+      "thread_id": "thr-course-2025-11-04",
+      "account_id": "mail-mingyu",
+      "from": "oren.becker@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 2310 TA team: Final grading session",
+      "body": "Hi all,\n\nPlease see the course site for the updated materials. Let me know by Friday if anything is unclear.\n\nBest,\nOren Becker",
+      "received_at": "2025-11-04T16:30:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2025-11-06",
+      "thread_id": "thr-course-2025-11-06",
+      "account_id": "mail-mingyu",
+      "from": "linnea.hart@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6420 Traffic Flow Theory: Term project rubric",
+      "body": "Hi all,\n\nA quick logistics note for this week. Details are on the course site; bring questions to office hours.\n\nBest,\nLinnea Hart",
+      "received_at": "2025-11-06T13:05:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2025-11-13",
+      "thread_id": "thr-course-2025-11-13",
+      "account_id": "mail-mingyu",
+      "from": "priscilla.nwosu@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6110 Transportation Planning: Final exam information",
+      "body": "Hi all,\n\nThanks for your patience this week. The schedule on the course site is now current.\n\nBest,\nPriscilla Nwosu",
+      "received_at": "2025-11-13T08:12:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-isss-news-202511",
+      "thread_id": "thr-isss-news-202511",
+      "account_id": "mail-mingyu",
+      "from": "isss@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "ISSS November 2025 newsletter",
+      "body": "Halvorsen University: International Student & Scholar Services\nNovember 2025 newsletter\n\n1. Spring registration opens November 10. Holds on your account can block registration.\n\n2. Thanksgiving: ISSS closes at noon on November 26 and reopens December 1.\n\n3. Driving in the US: international driving permits and state licenses explained.\n\n4. Workshop: building a US-style resume, November 18.\n\nQuestions? Reply to this email or visit Larsen Hall 210, Monday to Friday, 10 am to 4 pm.\nISSS",
+      "received_at": "2025-11-14T09:30:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2025-11-18",
+      "thread_id": "thr-course-2025-11-18",
+      "account_id": "mail-mingyu",
+      "from": "oren.becker@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 2310 TA team: Final grading session",
+      "body": "Hi all,\n\nThanks for your patience this week. The schedule on the course site is now current.\n\nBest,\nOren Becker",
+      "received_at": "2025-11-18T19:22:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2025-11-20",
+      "thread_id": "thr-course-2025-11-20",
+      "account_id": "mail-mingyu",
+      "from": "linnea.hart@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6420 Traffic Flow Theory: Final exam room",
+      "body": "Hi all,\n\nReminder that submissions are due Sunday at 11:59 pm. Late work follows the policy in the syllabus.\n\nBest,\nLinnea Hart",
+      "received_at": "2025-11-20T10:47:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2025-11-25",
+      "thread_id": "thr-course-2025-11-25",
+      "account_id": "mail-mingyu",
+      "from": "priscilla.nwosu@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6110 Transportation Planning: Final project presentations",
+      "body": "Hi all,\n\nPlease see the course site for the updated materials. Let me know by Friday if anything is unclear.\n\nBest,\nPriscilla Nwosu",
+      "received_at": "2025-11-25T08:12:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-rent-2025-11-25",
+      "thread_id": "thr-rent-2025-11-25",
+      "account_id": "mail-mingyu",
+      "from": "leasing@briarwood-apts.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Briarwood Apartments: rent reminder",
+      "body": "Hello Mingyu,\n\nThis is a reminder that rent for unit 4C is due on the 1st. Pay through the resident portal to avoid the late fee after the 5th.\n\nBriarwood Leasing Office",
+      "received_at": "2025-11-25T09:00:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2025-11-25",
+      "thread_id": "thr-receipt-2025-11-25",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: rice cooker inner pot",
+      "body": "Thanks for your order.\n\nItem: rice cooker inner pot\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2025-11-25T18:40:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2025-11-27",
+      "thread_id": "thr-course-2025-11-27",
+      "account_id": "mail-mingyu",
+      "from": "oren.becker@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 2310 TA team: Exam proctoring assignments",
+      "body": "Hi all,\n\nA quick logistics note for this week. Details are on the course site; bring questions to office hours.\n\nBest,\nOren Becker",
+      "received_at": "2025-11-27T19:22:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2025-12-08",
+      "thread_id": "thr-receipt-2025-12-08",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: graph paper notebooks",
+      "body": "Thanks for your order.\n\nItem: graph paper notebooks\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2025-12-08T18:40:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2025-12-09",
+      "thread_id": "thr-course-2025-12-09",
+      "account_id": "mail-mingyu",
+      "from": "linnea.hart@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6420 Traffic Flow Theory: Reading for next week",
+      "body": "Hi all,\n\nReminder that submissions are due Sunday at 11:59 pm. Late work follows the policy in the syllabus.\n\nBest,\nLinnea Hart",
+      "received_at": "2025-12-09T19:22:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2025-12-11",
+      "thread_id": "thr-receipt-2025-12-11",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: winter gloves",
+      "body": "Thanks for your order.\n\nItem: winter gloves\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2025-12-11T18:40:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-isss-news-202512",
+      "thread_id": "thr-isss-news-202512",
+      "account_id": "mail-mingyu",
+      "from": "isss@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "ISSS December 2025 newsletter",
+      "body": "Halvorsen University: International Student & Scholar Services\nDecember 2025 newsletter\n\n1. Winter travel: a DSO travel signature on page 2 of your I-20 is valid for re-entry for 12 months. Email isss@halvorsen.example at least 5 business days before you leave, with your H-number and travel dates.\n\n2. ISSS will be closed from December 19, 2025 through January 2, 2026.\n\n3. Final exams: keep your enrollment in good standing for spring.\n\n4. Holiday potluck on December 10 in Larsen Hall 210.\n\nQuestions? Reply to this email or visit Larsen Hall 210, Monday to Friday, 10 am to 4 pm.\nISSS",
+      "received_at": "2025-12-14T09:30:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2025-12-20",
+      "thread_id": "thr-receipt-2025-12-20",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: graph paper notebooks",
+      "body": "Thanks for your order.\n\nItem: graph paper notebooks\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2025-12-20T18:40:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-rent-2025-12-25",
+      "thread_id": "thr-rent-2025-12-25",
+      "account_id": "mail-mingyu",
+      "from": "leasing@briarwood-apts.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Briarwood Apartments: rent reminder",
+      "body": "Hello Mingyu,\n\nThis is a reminder that rent for unit 4C is due on the 1st. Pay through the resident portal to avoid the late fee after the 5th.\n\nBriarwood Leasing Office",
+      "received_at": "2025-12-25T09:00:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-req-2026-01",
+      "thread_id": "thr-travel-sig-2026-01",
+      "account_id": "mail-mingyu",
+      "from": "mingyu.chen@halvorsen.example",
+      "to": [
+        "isss@halvorsen.example"
+      ],
+      "subject": "Urgent: travel signature request",
+      "body": "Hello ISSS,\n\nI am traveling to Toronto for the TransportCanada student workshop from January 9 to January 12, 2026, and I just realized my I-20 has no travel signature yet. Could I please request one? I am sorry for the short notice.\n\nName: Mingyu Chen\nH-number: H00418237\nDeparture: January 9, 2026\nReturn: January 12, 2026\n\nThank you,\nMingyu",
+      "received_at": "2026-01-02T22:14:00-05:00",
+      "sent_at": "2026-01-02T22:14:00-05:00",
+      "folder": "sent",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-isss-2026-01-05",
+      "thread_id": "thr-travel-sig-2026-01",
+      "account_id": "mail-mingyu",
+      "from": "renata.vos@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Re: Urgent: travel signature request",
+      "body": "Hi Mingyu,\n\nWe received your request. Because you travel on Friday, we will try to have it ready tomorrow afternoon. Please plan more time next trip: five business days is our standard.\n\nRenata Vos\nDesignated School Official, ISSS",
+      "received_at": "2026-01-05T11:02:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-isss-2026-01-06",
+      "thread_id": "thr-travel-sig-2026-01",
+      "account_id": "mail-mingyu",
+      "from": "renata.vos@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Re: Urgent: travel signature request",
+      "body": "Hi Mingyu,\n\nYour travel signature is complete. Please pick up your I-20 at the ISSS front desk (Larsen Hall 210) today before 4 pm. Bring your passport.\n\nThe signature is valid for one year from today's date.\n\nRenata Vos\nDesignated School Official, ISSS",
+      "received_at": "2026-01-06T14:40:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-thanks-2026-01-06",
+      "thread_id": "thr-travel-sig-2026-01",
+      "account_id": "mail-mingyu",
+      "from": "mingyu.chen@halvorsen.example",
+      "to": [
+        "renata.vos@halvorsen.example"
+      ],
+      "subject": "Re: Urgent: travel signature request",
+      "body": "Picked it up. Thank you so much, Renata!\n\nMingyu",
+      "received_at": "2026-01-06T15:55:00-05:00",
+      "sent_at": "2026-01-06T15:55:00-05:00",
+      "folder": "sent",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-isss-news-202601",
+      "thread_id": "thr-isss-news-202601",
+      "account_id": "mail-mingyu",
+      "from": "isss@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "ISSS January 2026 newsletter",
+      "body": "Halvorsen University: International Student & Scholar Services\nJanuary 2026 newsletter\n\n1. Welcome back! Spring classes start January 20.\n\n2. Tax season is coming. Nonresident tax workshops will be announced in February.\n\n3. Reminder: report any address change within 10 days.\n\n4. Spring OPT information sessions start in March.\n\nQuestions? Reply to this email or visit Larsen Hall 210, Monday to Friday, 10 am to 4 pm.\nISSS",
+      "received_at": "2026-01-14T09:30:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-01-22",
+      "thread_id": "thr-course-2026-01-22",
+      "account_id": "mail-mingyu",
+      "from": "priscilla.nwosu@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6110 Transportation Planning: Field trip to the regional planning office",
+      "body": "Hi all,\n\nPlease see the course site for the updated materials. Let me know by Friday if anything is unclear.\n\nBest,\nPriscilla Nwosu",
+      "received_at": "2026-01-22T08:12:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-rent-2026-01-25",
+      "thread_id": "thr-rent-2026-01-25",
+      "account_id": "mail-mingyu",
+      "from": "leasing@briarwood-apts.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Briarwood Apartments: rent reminder",
+      "body": "Hello Mingyu,\n\nThis is a reminder that rent for unit 4C is due on the 1st. Pay through the resident portal to avoid the late fee after the 5th.\n\nBriarwood Leasing Office",
+      "received_at": "2026-01-25T09:00:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-01-27",
+      "thread_id": "thr-course-2026-01-27",
+      "account_id": "mail-mingyu",
+      "from": "oren.becker@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 2310 TA team: Section coverage swap",
+      "body": "Hi all,\n\nReminder that submissions are due Sunday at 11:59 pm. Late work follows the policy in the syllabus.\n\nBest,\nOren Becker",
+      "received_at": "2026-01-27T08:12:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-01-29",
+      "thread_id": "thr-course-2026-01-29",
+      "account_id": "mail-mingyu",
+      "from": "linnea.hart@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6420 Traffic Flow Theory: Term project rubric",
+      "body": "Hi all,\n\nA quick logistics note for this week. Details are on the course site; bring questions to office hours.\n\nBest,\nLinnea Hart",
+      "received_at": "2026-01-29T19:22:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-02-05",
+      "thread_id": "thr-course-2026-02-05",
+      "account_id": "mail-mingyu",
+      "from": "priscilla.nwosu@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6110 Transportation Planning: Lab 3 dataset",
+      "body": "Hi all,\n\nThanks for your patience this week. The schedule on the course site is now current.\n\nBest,\nPriscilla Nwosu",
+      "received_at": "2026-02-05T19:22:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-02-10",
+      "thread_id": "thr-course-2026-02-10",
+      "account_id": "mail-mingyu",
+      "from": "oren.becker@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 2310 TA team: Section coverage swap",
+      "body": "Hi all,\n\nA quick logistics note for this week. Details are on the course site; bring questions to office hours.\n\nBest,\nOren Becker",
+      "received_at": "2026-02-10T10:47:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-02-12",
+      "thread_id": "thr-course-2026-02-12",
+      "account_id": "mail-mingyu",
+      "from": "linnea.hart@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6420 Traffic Flow Theory: Reading for next week",
+      "body": "Hi all,\n\nThanks for your patience this week. The schedule on the course site is now current.\n\nBest,\nLinnea Hart",
+      "received_at": "2026-02-12T16:30:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-isss-news-202602",
+      "thread_id": "thr-isss-news-202602",
+      "account_id": "mail-mingyu",
+      "from": "isss@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "ISSS February 2026 newsletter",
+      "body": "Halvorsen University: International Student & Scholar Services\nFebruary 2026 newsletter\n\n1. Nonresident tax filing: the free tax software code will arrive in your inbox by March 1. Do not use resident tax software.\n\n2. Form 8843 is required for every F-1 student, even with no US income.\n\n3. Lunar New Year celebration on February 17.\n\n4. Summer travel planning: check your passport expiration date now.\n\nQuestions? Reply to this email or visit Larsen Hall 210, Monday to Friday, 10 am to 4 pm.\nISSS",
+      "received_at": "2026-02-14T09:30:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-02-17",
+      "thread_id": "thr-course-2026-02-17",
+      "account_id": "mail-mingyu",
+      "from": "priscilla.nwosu@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6110 Transportation Planning: Final project presentations",
+      "body": "Hi all,\n\nThanks for your patience this week. The schedule on the course site is now current.\n\nBest,\nPriscilla Nwosu",
+      "received_at": "2026-02-17T13:05:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-02-19",
+      "thread_id": "thr-course-2026-02-19",
+      "account_id": "mail-mingyu",
+      "from": "oren.becker@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 2310 TA team: Final grading session",
+      "body": "Hi all,\n\nA quick logistics note for this week. Details are on the course site; bring questions to office hours.\n\nBest,\nOren Becker",
+      "received_at": "2026-02-19T13:05:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-02-24",
+      "thread_id": "thr-course-2026-02-24",
+      "account_id": "mail-mingyu",
+      "from": "linnea.hart@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6420 Traffic Flow Theory: Term project rubric",
+      "body": "Hi all,\n\nA quick logistics note for this week. Details are on the course site; bring questions to office hours.\n\nBest,\nLinnea Hart",
+      "received_at": "2026-02-24T16:30:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-rent-2026-02-25",
+      "thread_id": "thr-rent-2026-02-25",
+      "account_id": "mail-mingyu",
+      "from": "leasing@briarwood-apts.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Briarwood Apartments: rent reminder",
+      "body": "Hello Mingyu,\n\nThis is a reminder that rent for unit 4C is due on the 1st. Pay through the resident portal to avoid the late fee after the 5th.\n\nBriarwood Leasing Office",
+      "received_at": "2026-02-25T09:00:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2026-02-27",
+      "thread_id": "thr-receipt-2026-02-27",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: noise-cancelling earbuds case",
+      "body": "Thanks for your order.\n\nItem: noise-cancelling earbuds case\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2026-02-27T18:40:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2026-03-02",
+      "thread_id": "thr-receipt-2026-03-02",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: tea sampler",
+      "body": "Thanks for your order.\n\nItem: tea sampler\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2026-03-02T18:40:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-03-03",
+      "thread_id": "thr-course-2026-03-03",
+      "account_id": "mail-mingyu",
+      "from": "priscilla.nwosu@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6110 Transportation Planning: Final project presentations",
+      "body": "Hi all,\n\nA quick logistics note for this week. Details are on the course site; bring questions to office hours.\n\nBest,\nPriscilla Nwosu",
+      "received_at": "2026-03-03T13:05:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-03-05",
+      "thread_id": "thr-course-2026-03-05",
+      "account_id": "mail-mingyu",
+      "from": "oren.becker@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 2310 TA team: Regrade requests",
+      "body": "Hi all,\n\nPlease see the course site for the updated materials. Let me know by Friday if anything is unclear.\n\nBest,\nOren Becker",
+      "received_at": "2026-03-05T13:05:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2026-03-05",
+      "thread_id": "thr-receipt-2026-03-05",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: rice cooker inner pot",
+      "body": "Thanks for your order.\n\nItem: rice cooker inner pot\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2026-03-05T18:40:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2026-03-13",
+      "thread_id": "thr-receipt-2026-03-13",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: USB-C cable",
+      "body": "Thanks for your order.\n\nItem: USB-C cable\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2026-03-13T18:40:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-isss-news-202603",
+      "thread_id": "thr-isss-news-202603",
+      "account_id": "mail-mingyu",
+      "from": "isss@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "ISSS March 2026 newsletter",
+      "body": "Halvorsen University: International Student & Scholar Services\nMarch 2026 newsletter\n\n1. OPT information session March 12. Apply up to 90 days before your program end date.\n\n2. Daylight saving time begins March 8.\n\n3. Summer course registration and full-time status: graduate students do not need summer enrollment if they continue in fall.\n\nQuestions? Reply to this email or visit Larsen Hall 210, Monday to Friday, 10 am to 4 pm.\nISSS",
+      "received_at": "2026-03-14T09:30:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2026-03-14",
+      "thread_id": "thr-receipt-2026-03-14",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: thermos",
+      "body": "Thanks for your order.\n\nItem: thermos\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2026-03-14T18:40:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-03-19",
+      "thread_id": "thr-course-2026-03-19",
+      "account_id": "mail-mingyu",
+      "from": "linnea.hart@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6420 Traffic Flow Theory: Guest lecture on connected vehicles",
+      "body": "Hi all,\n\nPlease see the course site for the updated materials. Let me know by Friday if anything is unclear.\n\nBest,\nLinnea Hart",
+      "received_at": "2026-03-19T19:22:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2026-03-20",
+      "thread_id": "thr-receipt-2026-03-20",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: graph paper notebooks",
+      "body": "Thanks for your order.\n\nItem: graph paper notebooks\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2026-03-20T18:40:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-rent-2026-03-25",
+      "thread_id": "thr-rent-2026-03-25",
+      "account_id": "mail-mingyu",
+      "from": "leasing@briarwood-apts.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Briarwood Apartments: rent reminder",
+      "body": "Hello Mingyu,\n\nThis is a reminder that rent for unit 4C is due on the 1st. Pay through the resident portal to avoid the late fee after the 5th.\n\nBriarwood Leasing Office",
+      "received_at": "2026-03-25T09:00:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2026-03-29",
+      "thread_id": "thr-receipt-2026-03-29",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: rice cooker inner pot",
+      "body": "Thanks for your order.\n\nItem: rice cooker inner pot\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2026-03-29T18:40:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-03-31",
+      "thread_id": "thr-course-2026-03-31",
+      "account_id": "mail-mingyu",
+      "from": "priscilla.nwosu@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6110 Transportation Planning: Final project presentations",
+      "body": "Hi all,\n\nPlease see the course site for the updated materials. Let me know by Friday if anything is unclear.\n\nBest,\nPriscilla Nwosu",
+      "received_at": "2026-03-31T10:47:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-04-02",
+      "thread_id": "thr-course-2026-04-02",
+      "account_id": "mail-mingyu",
+      "from": "oren.becker@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 2310 TA team: Final grading session",
+      "body": "Hi all,\n\nA quick logistics note for this week. Details are on the course site; bring questions to office hours.\n\nBest,\nOren Becker",
+      "received_at": "2026-04-02T19:22:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-04-07",
+      "thread_id": "thr-course-2026-04-07",
+      "account_id": "mail-mingyu",
+      "from": "linnea.hart@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6420 Traffic Flow Theory: Midterm logistics",
+      "body": "Hi all,\n\nReminder that submissions are due Sunday at 11:59 pm. Late work follows the policy in the syllabus.\n\nBest,\nLinnea Hart",
+      "received_at": "2026-04-07T08:12:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-04-09",
+      "thread_id": "thr-course-2026-04-09",
+      "account_id": "mail-mingyu",
+      "from": "priscilla.nwosu@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6110 Transportation Planning: Lab 3 dataset",
+      "body": "Hi all,\n\nReminder that submissions are due Sunday at 11:59 pm. Late work follows the policy in the syllabus.\n\nBest,\nPriscilla Nwosu",
+      "received_at": "2026-04-09T19:22:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-cormora-2026-04",
+      "thread_id": "thr-cormora-summer",
+      "account_id": "mail-mingyu",
+      "from": "bookings@cormora-air.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Your Cormora Air booking: TQ5M8H",
+      "body": "Thank you for flying Cormora Air.\n\nBooking reference: TQ5M8H\nPassenger: CHEN/MINGYU\n\nOutbound: CR 881, Saturday, June 20, 2026. Washington Dulles (IAD) 11:35, arriving Shanghai Pudong (PVG) Sunday, June 21, 2026 at 15:10 local time.\nReturn: CR 882, Monday, August 10, 2026. Shanghai Pudong (PVG) 13:05, arriving Washington Dulles (IAD) the same day at 14:55 local time.\n\nFare: Economy Saver. Changes cost USD 300 plus any fare difference.",
+      "received_at": "2026-04-11T21:08:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-04-14",
+      "thread_id": "thr-course-2026-04-14",
+      "account_id": "mail-mingyu",
+      "from": "oren.becker@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 2310 TA team: Regrade requests",
+      "body": "Hi all,\n\nReminder that submissions are due Sunday at 11:59 pm. Late work follows the policy in the syllabus.\n\nBest,\nOren Becker",
+      "received_at": "2026-04-14T08:12:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-isss-news-202604",
+      "thread_id": "thr-isss-news-202604",
+      "account_id": "mail-mingyu",
+      "from": "isss@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "ISSS April 2026 newsletter",
+      "body": "Halvorsen University: International Student & Scholar Services\nApril 2026 newsletter\n\n1. Summer travel: check that your travel signature, visa and passport are valid through your return date.\n\n2. Spring final exams run May 4 to May 12.\n\n3. Graduating this spring? Schedule your exit advising appointment.\n\nQuestions? Reply to this email or visit Larsen Hall 210, Monday to Friday, 10 am to 4 pm.\nISSS",
+      "received_at": "2026-04-14T09:30:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-04-16",
+      "thread_id": "thr-course-2026-04-16",
+      "account_id": "mail-mingyu",
+      "from": "linnea.hart@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6420 Traffic Flow Theory: Midterm logistics",
+      "body": "Hi all,\n\nPlease see the course site for the updated materials. Let me know by Friday if anything is unclear.\n\nBest,\nLinnea Hart",
+      "received_at": "2026-04-16T10:47:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-04-21",
+      "thread_id": "thr-course-2026-04-21",
+      "account_id": "mail-mingyu",
+      "from": "priscilla.nwosu@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6110 Transportation Planning: Midterm grades posted",
+      "body": "Hi all,\n\nPlease see the course site for the updated materials. Let me know by Friday if anything is unclear.\n\nBest,\nPriscilla Nwosu",
+      "received_at": "2026-04-21T13:05:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-04-23",
+      "thread_id": "thr-course-2026-04-23",
+      "account_id": "mail-mingyu",
+      "from": "oren.becker@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 2310 TA team: Exam proctoring assignments",
+      "body": "Hi all,\n\nReminder that submissions are due Sunday at 11:59 pm. Late work follows the policy in the syllabus.\n\nBest,\nOren Becker",
+      "received_at": "2026-04-23T10:47:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-rent-2026-04-25",
+      "thread_id": "thr-rent-2026-04-25",
+      "account_id": "mail-mingyu",
+      "from": "leasing@briarwood-apts.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Briarwood Apartments: rent reminder",
+      "body": "Hello Mingyu,\n\nThis is a reminder that rent for unit 4C is due on the 1st. Pay through the resident portal to avoid the late fee after the 5th.\n\nBriarwood Leasing Office",
+      "received_at": "2026-04-25T09:00:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2026-04-25",
+      "thread_id": "thr-receipt-2026-04-25",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: printer paper",
+      "body": "Thanks for your order.\n\nItem: printer paper\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2026-04-25T18:40:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-04-28",
+      "thread_id": "thr-course-2026-04-28",
+      "account_id": "mail-mingyu",
+      "from": "linnea.hart@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6420 Traffic Flow Theory: Office hours moved",
+      "body": "Hi all,\n\nReminder that submissions are due Sunday at 11:59 pm. Late work follows the policy in the syllabus.\n\nBest,\nLinnea Hart",
+      "received_at": "2026-04-28T19:22:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2026-04-29",
+      "thread_id": "thr-receipt-2026-04-29",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: USB-C cable",
+      "body": "Thanks for your order.\n\nItem: USB-C cable\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2026-04-29T18:40:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-04-30",
+      "thread_id": "thr-course-2026-04-30",
+      "account_id": "mail-mingyu",
+      "from": "priscilla.nwosu@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6110 Transportation Planning: Final project presentations",
+      "body": "Hi all,\n\nPlease see the course site for the updated materials. Let me know by Friday if anything is unclear.\n\nBest,\nPriscilla Nwosu",
+      "received_at": "2026-04-30T10:47:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-05-07",
+      "thread_id": "thr-course-2026-05-07",
+      "account_id": "mail-mingyu",
+      "from": "oren.becker@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 2310 TA team: Regrade requests",
+      "body": "Hi all,\n\nReminder that submissions are due Sunday at 11:59 pm. Late work follows the policy in the syllabus.\n\nBest,\nOren Becker",
+      "received_at": "2026-05-07T16:30:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2026-05-11",
+      "thread_id": "thr-receipt-2026-05-11",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: noise-cancelling earbuds case",
+      "body": "Thanks for your order.\n\nItem: noise-cancelling earbuds case\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2026-05-11T18:40:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2026-05-13",
+      "thread_id": "thr-receipt-2026-05-13",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: winter gloves",
+      "body": "Thanks for your order.\n\nItem: winter gloves\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2026-05-13T18:40:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-isss-news-202605",
+      "thread_id": "thr-isss-news-202605",
+      "account_id": "mail-mingyu",
+      "from": "isss@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "ISSS May 2026 newsletter",
+      "body": "Halvorsen University: International Student & Scholar Services\nMay 2026 newsletter\n\n1. Congratulations to our graduates!\n\n2. ISSS summer hours: Monday to Friday, 9 am to 3 pm.\n\n3. Reminder to report address changes over the summer within 10 days.\n\nQuestions? Reply to this email or visit Larsen Hall 210, Monday to Friday, 10 am to 4 pm.\nISSS",
+      "received_at": "2026-05-14T09:30:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-rent-2026-05-25",
+      "thread_id": "thr-rent-2026-05-25",
+      "account_id": "mail-mingyu",
+      "from": "leasing@briarwood-apts.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Briarwood Apartments: rent reminder",
+      "body": "Hello Mingyu,\n\nThis is a reminder that rent for unit 4C is due on the 1st. Pay through the resident portal to avoid the late fee after the 5th.\n\nBriarwood Leasing Office",
+      "received_at": "2026-05-25T09:00:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-isss-news-202606",
+      "thread_id": "thr-isss-news-202606",
+      "account_id": "mail-mingyu",
+      "from": "isss@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "ISSS June 2026 newsletter",
+      "body": "Halvorsen University: International Student & Scholar Services\nJune 2026 newsletter\n\n1. Summer hours continue through August 14.\n\n2. Visa renewals abroad: expect longer wait times at consulates this summer.\n\n3. Fall check-in opens August 17.\n\nQuestions? Reply to this email or visit Larsen Hall 210, Monday to Friday, 10 am to 4 pm.\nISSS",
+      "received_at": "2026-06-14T09:30:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2026-06-17",
+      "thread_id": "thr-receipt-2026-06-17",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: graph paper notebooks",
+      "body": "Thanks for your order.\n\nItem: graph paper notebooks\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2026-06-17T18:40:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-rent-2026-06-25",
+      "thread_id": "thr-rent-2026-06-25",
+      "account_id": "mail-mingyu",
+      "from": "leasing@briarwood-apts.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Briarwood Apartments: rent reminder",
+      "body": "Hello Mingyu,\n\nThis is a reminder that rent for unit 4C is due on the 1st. Pay through the resident portal to avoid the late fee after the 5th.\n\nBriarwood Leasing Office",
+      "received_at": "2026-06-25T09:00:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2026-07-12",
+      "thread_id": "thr-receipt-2026-07-12",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: desk lamp",
+      "body": "Thanks for your order.\n\nItem: desk lamp\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2026-07-12T18:40:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-isss-news-202607",
+      "thread_id": "thr-isss-news-202607",
+      "account_id": "mail-mingyu",
+      "from": "isss@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "ISSS July 2026 newsletter",
+      "body": "Halvorsen University: International Student & Scholar Services\nJuly 2026 newsletter\n\n1. Fall orientation volunteers needed.\n\n2. Health insurance renewal for fall: enrollment is automatic for students without a waiver.\n\n3. Fourth of July: ISSS is closed July 3.\n\nQuestions? Reply to this email or visit Larsen Hall 210, Monday to Friday, 10 am to 4 pm.\nISSS",
+      "received_at": "2026-07-14T09:30:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2026-07-22",
+      "thread_id": "thr-receipt-2026-07-22",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: desk lamp",
+      "body": "Thanks for your order.\n\nItem: desk lamp\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2026-07-22T18:40:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-rent-2026-07-25",
+      "thread_id": "thr-rent-2026-07-25",
+      "account_id": "mail-mingyu",
+      "from": "leasing@briarwood-apts.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Briarwood Apartments: rent reminder",
+      "body": "Hello Mingyu,\n\nThis is a reminder that rent for unit 4C is due on the 1st. Pay through the resident portal to avoid the late fee after the 5th.\n\nBriarwood Leasing Office",
+      "received_at": "2026-07-25T09:00:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2026-07-31",
+      "thread_id": "thr-receipt-2026-07-31",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: rice cooker inner pot",
+      "body": "Thanks for your order.\n\nItem: rice cooker inner pot\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2026-07-31T18:40:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-isss-news-202608",
+      "thread_id": "thr-isss-news-202608",
+      "account_id": "mail-mingyu",
+      "from": "isss@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "ISSS August 2026 newsletter",
+      "body": "Halvorsen University: International Student & Scholar Services\nAugust 2026 newsletter\n\n1. Welcome back! Fall classes start August 31.\n\n2. Coffee hour returns September 3, Thursdays at 4 pm in Larsen Hall 210.\n\n3. Full-time enrollment reminder: at least 9 credits for graduate students.\n\nQuestions? Reply to this email or visit Larsen Hall 210, Monday to Friday, 10 am to 4 pm.\nISSS",
+      "received_at": "2026-08-14T09:30:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-rent-2026-08-25",
+      "thread_id": "thr-rent-2026-08-25",
+      "account_id": "mail-mingyu",
+      "from": "leasing@briarwood-apts.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Briarwood Apartments: rent reminder",
+      "body": "Hello Mingyu,\n\nThis is a reminder that rent for unit 4C is due on the 1st. Pay through the resident portal to avoid the late fee after the 5th.\n\nBriarwood Leasing Office",
+      "received_at": "2026-08-25T09:00:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2026-08-30",
+      "thread_id": "thr-receipt-2026-08-30",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: thermos",
+      "body": "Thanks for your order.\n\nItem: thermos\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2026-08-30T18:40:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-09-01",
+      "thread_id": "thr-course-2026-09-01",
+      "account_id": "mail-mingyu",
+      "from": "linnea.hart@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6420 Traffic Flow Theory: Project groups",
+      "body": "Hi all,\n\nReminder that submissions are due Sunday at 11:59 pm. Late work follows the policy in the syllabus.\n\nBest,\nLinnea Hart",
+      "received_at": "2026-09-01T16:30:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2026-09-02",
+      "thread_id": "thr-receipt-2026-09-02",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: desk lamp",
+      "body": "Thanks for your order.\n\nItem: desk lamp\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2026-09-02T18:40:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-09-03",
+      "thread_id": "thr-course-2026-09-03",
+      "account_id": "mail-mingyu",
+      "from": "priscilla.nwosu@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6110 Transportation Planning: Survey design assignment",
+      "body": "Hi all,\n\nReminder that submissions are due Sunday at 11:59 pm. Late work follows the policy in the syllabus.\n\nBest,\nPriscilla Nwosu",
+      "received_at": "2026-09-03T08:12:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2026-09-03",
+      "thread_id": "thr-receipt-2026-09-03",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: winter gloves",
+      "body": "Thanks for your order.\n\nItem: winter gloves\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2026-09-03T18:40:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-09-08",
+      "thread_id": "thr-course-2026-09-08",
+      "account_id": "mail-mingyu",
+      "from": "oren.becker@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 2310 TA team: Grading schedule this week",
+      "body": "Hi all,\n\nPlease see the course site for the updated materials. Let me know by Friday if anything is unclear.\n\nBest,\nOren Becker",
+      "received_at": "2026-09-08T16:30:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-09-10",
+      "thread_id": "thr-course-2026-09-10",
+      "account_id": "mail-mingyu",
+      "from": "linnea.hart@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6420 Traffic Flow Theory: Problem set posted",
+      "body": "Hi all,\n\nReminder that submissions are due Sunday at 11:59 pm. Late work follows the policy in the syllabus.\n\nBest,\nLinnea Hart",
+      "received_at": "2026-09-10T13:05:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-isss-news-202609",
+      "thread_id": "thr-isss-news-202609",
+      "account_id": "mail-mingyu",
+      "from": "isss@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "ISSS September 2026 newsletter",
+      "body": "Halvorsen University: International Student & Scholar Services\nSeptember 2026 newsletter\n\n1. Welcome to our newest students: check-in closes September 18.\n\n2. CPT and internship planning session on September 24 at noon.\n\n3. Full-time enrollment: dropping below 9 credits needs ISSS approval first.\n\n4. Address reporting: update your US address within 10 days of a move.\n\n5. New this fall: travel-signature requests now go to isss-travel@halvorsen.example. The general inbox (isss@halvorsen.example) no longer accepts travel-signature requests. Include your H-number and your departure and return dates.\n\n6. Winter closure: ISSS is closed from December 18, 2026 through January 4, 2027. Travel-signature requests must be received by Friday, December 4 at 5:00 pm to be ready before the closure.\n\n7. Tax residency questions: nonresident tax workshops return in February.\n\n8. Coffee hour, Thursdays at 4 pm in Larsen Hall 210.\n\nQuestions? Reply to this email or visit Larsen Hall 210, Monday to Friday, 10 am to 4 pm.\nISSS",
+      "received_at": "2026-09-14T09:30:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-09-15",
+      "thread_id": "thr-course-2026-09-15",
+      "account_id": "mail-mingyu",
+      "from": "priscilla.nwosu@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6110 Transportation Planning: Midterm grades posted",
+      "body": "Hi all,\n\nPlease see the course site for the updated materials. Let me know by Friday if anything is unclear.\n\nBest,\nPriscilla Nwosu",
+      "received_at": "2026-09-15T13:05:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-09-17",
+      "thread_id": "thr-course-2026-09-17",
+      "account_id": "mail-mingyu",
+      "from": "oren.becker@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 2310 TA team: Grading schedule this week",
+      "body": "Hi all,\n\nThanks for your patience this week. The schedule on the course site is now current.\n\nBest,\nOren Becker",
+      "received_at": "2026-09-17T16:30:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-09-24",
+      "thread_id": "thr-course-2026-09-24",
+      "account_id": "mail-mingyu",
+      "from": "linnea.hart@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6420 Traffic Flow Theory: Office hours moved",
+      "body": "Hi all,\n\nThanks for your patience this week. The schedule on the course site is now current.\n\nBest,\nLinnea Hart",
+      "received_at": "2026-09-24T10:47:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-rent-2026-09-25",
+      "thread_id": "thr-rent-2026-09-25",
+      "account_id": "mail-mingyu",
+      "from": "leasing@briarwood-apts.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Briarwood Apartments: rent reminder",
+      "body": "Hello Mingyu,\n\nThis is a reminder that rent for unit 4C is due on the 1st. Pay through the resident portal to avoid the late fee after the 5th.\n\nBriarwood Leasing Office",
+      "received_at": "2026-09-25T09:00:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-isss-news-202610",
+      "thread_id": "thr-isss-news-202610",
+      "account_id": "mail-mingyu",
+      "from": "isss@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "ISSS October 2026 newsletter",
+      "body": "Halvorsen University: International Student & Scholar Services\nOctober 2026 newsletter\n\n1. OPT applications for May 2027 graduates open February 2027; information sessions start in January.\n\n2. Halloween safety reminders.\n\n3. Health insurance: spring waiver deadline is January 15.\n\n4. Election season: F-1 students cannot vote in US elections. Please do not register to vote.\n\nQuestions? Reply to this email or visit Larsen Hall 210, Monday to Friday, 10 am to 4 pm.\nISSS",
+      "received_at": "2026-10-14T09:30:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2026-10-16",
+      "thread_id": "thr-receipt-2026-10-16",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: rice cooker inner pot",
+      "body": "Thanks for your order.\n\nItem: rice cooker inner pot\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2026-10-16T18:40:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-10-20",
+      "thread_id": "thr-course-2026-10-20",
+      "account_id": "mail-mingyu",
+      "from": "priscilla.nwosu@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6110 Transportation Planning: Field trip to the regional planning office",
+      "body": "Hi all,\n\nReminder that submissions are due Sunday at 11:59 pm. Late work follows the policy in the syllabus.\n\nBest,\nPriscilla Nwosu",
+      "received_at": "2026-10-20T13:05:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-10-22",
+      "thread_id": "thr-course-2026-10-22",
+      "account_id": "mail-mingyu",
+      "from": "oren.becker@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 2310 TA team: Regrade requests",
+      "body": "Hi all,\n\nPlease see the course site for the updated materials. Let me know by Friday if anything is unclear.\n\nBest,\nOren Becker",
+      "received_at": "2026-10-22T08:12:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-rent-2026-10-25",
+      "thread_id": "thr-rent-2026-10-25",
+      "account_id": "mail-mingyu",
+      "from": "leasing@briarwood-apts.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Briarwood Apartments: rent reminder",
+      "body": "Hello Mingyu,\n\nThis is a reminder that rent for unit 4C is due on the 1st. Pay through the resident portal to avoid the late fee after the 5th.\n\nBriarwood Leasing Office",
+      "received_at": "2026-10-25T09:00:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-10-27",
+      "thread_id": "thr-course-2026-10-27",
+      "account_id": "mail-mingyu",
+      "from": "linnea.hart@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6420 Traffic Flow Theory: Project groups",
+      "body": "Hi all,\n\nPlease see the course site for the updated materials. Let me know by Friday if anything is unclear.\n\nBest,\nLinnea Hart",
+      "received_at": "2026-10-27T19:22:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-10-29",
+      "thread_id": "thr-course-2026-10-29",
+      "account_id": "mail-mingyu",
+      "from": "priscilla.nwosu@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6110 Transportation Planning: Field trip to the regional planning office",
+      "body": "Hi all,\n\nPlease see the course site for the updated materials. Let me know by Friday if anything is unclear.\n\nBest,\nPriscilla Nwosu",
+      "received_at": "2026-10-29T08:12:00-04:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-11-03",
+      "thread_id": "thr-course-2026-11-03",
+      "account_id": "mail-mingyu",
+      "from": "oren.becker@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 2310 TA team: Section coverage swap",
+      "body": "Hi all,\n\nReminder that submissions are due Sunday at 11:59 pm. Late work follows the policy in the syllabus.\n\nBest,\nOren Becker",
+      "received_at": "2026-11-03T16:30:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2026-11-05",
+      "thread_id": "thr-receipt-2026-11-05",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: thermos",
+      "body": "Thanks for your order.\n\nItem: thermos\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2026-11-05T18:40:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-11-12",
+      "thread_id": "thr-course-2026-11-12",
+      "account_id": "mail-mingyu",
+      "from": "linnea.hart@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6420 Traffic Flow Theory: Midterm logistics",
+      "body": "Hi all,\n\nThanks for your patience this week. The schedule on the course site is now current.\n\nBest,\nLinnea Hart",
+      "received_at": "2026-11-12T10:47:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-isss-news-202611",
+      "thread_id": "thr-isss-news-202611",
+      "account_id": "mail-mingyu",
+      "from": "isss@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "ISSS November 2026 newsletter",
+      "body": "Halvorsen University: International Student & Scholar Services\nNovember 2026 newsletter\n\n1. Spring 2027 registration opened November 9. Clear any holds on your account.\n\n2. Thanksgiving: ISSS closes at noon on November 25 and reopens November 30.\n\n3. Driving with an out-of-state license: what to know.\n\n4. Gratitude week: share a note with someone who helped you this semester.\n\nQuestions? Reply to this email or visit Larsen Hall 210, Monday to Friday, 10 am to 4 pm.\nISSS",
+      "received_at": "2026-11-14T09:30:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-hart-2026-11-18",
+      "thread_id": "thr-hart-break",
+      "account_id": "mail-mingyu",
+      "from": "linnea.hart@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Winter break plans",
+      "body": "Hi Mingyu,\n\nHave a restful break. If you travel, please put your away dates on the lab calendar so I know when to expect the simulation results. Our first lab meeting of the spring is January 13.\n\nLinnea",
+      "received_at": "2026-11-18T17:20:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-hart-reply-2026-11-18",
+      "thread_id": "thr-hart-break",
+      "account_id": "mail-mingyu",
+      "from": "mingyu.chen@halvorsen.example",
+      "to": [
+        "linnea.hart@halvorsen.example"
+      ],
+      "subject": "Re: Winter break plans",
+      "body": "Thanks, Linnea. I will add my dates once my flights are booked. I will be back before January 13.\n\nMingyu",
+      "received_at": "2026-11-18T21:03:00-05:00",
+      "sent_at": "2026-11-18T21:03:00-05:00",
+      "folder": "sent",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-receipt-2026-11-23",
+      "thread_id": "thr-receipt-2026-11-23",
+      "account_id": "mail-mingyu",
+      "from": "orders@parcelo.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Parcelo order confirmed: tea sampler",
+      "body": "Thanks for your order.\n\nItem: tea sampler\nDelivery: 2–4 business days to Briarwood Apartments, unit 4C.\n\nParcelo",
+      "received_at": "2026-11-23T18:40:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-course-2026-11-24",
+      "thread_id": "thr-course-2026-11-24",
+      "account_id": "mail-mingyu",
+      "from": "priscilla.nwosu@halvorsen.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "CE 6110 Transportation Planning: Final project presentations",
+      "body": "Hi all,\n\nA quick logistics note for this week. Details are on the course site; bring questions to office hours.\n\nBest,\nPriscilla Nwosu",
+      "received_at": "2026-11-24T16:30:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-rent-2026-11-25",
+      "thread_id": "thr-rent-2026-11-25",
+      "account_id": "mail-mingyu",
+      "from": "leasing@briarwood-apts.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Briarwood Apartments: rent reminder",
+      "body": "Hello Mingyu,\n\nThis is a reminder that rent for unit 4C is due on the 1st. Pay through the resident portal to avoid the late fee after the 5th.\n\nBriarwood Leasing Office",
+      "received_at": "2026-11-25T09:00:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    },
+    {
+      "id": "m-cormora-2026-11",
+      "thread_id": "thr-cormora-winter",
+      "account_id": "mail-mingyu",
+      "from": "bookings@cormora-air.example",
+      "to": [
+        "mingyu.chen@halvorsen.example"
+      ],
+      "subject": "Your Cormora Air booking: QX7RLM",
+      "body": "Thank you for flying Cormora Air.\n\nBooking reference: QX7RLM\nPassenger: CHEN/MINGYU\n\nOutbound: CR 881, Saturday, December 19, 2026. Washington Dulles (IAD) 11:35, arriving Shanghai Pudong (PVG) Sunday, December 20, 2026 at 16:10 local time.\nReturn: CR 882, Saturday, January 9, 2027. Shanghai Pudong (PVG) 13:05, arriving Washington Dulles (IAD) the same day at 14:50 local time.\n\nFare: Economy Saver. Changes cost USD 300 plus any fare difference.\nOnline check-in opens 24 hours before departure.",
+      "received_at": "2026-11-29T23:41:00-05:00",
+      "folder": "inbox",
+      "read": true,
+      "attachments": []
+    }
+  ]
+}

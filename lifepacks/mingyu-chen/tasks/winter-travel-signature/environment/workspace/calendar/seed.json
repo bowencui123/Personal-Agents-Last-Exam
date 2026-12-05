@@ -1,0 +1,1646 @@
+{
+  "account_id": "calendar-mingyu",
+  "owner_person_id": "person-mingyu",
+  "calendar_id": "cal-mingyu",
+  "timezone": "America/New_York",
+  "events": [
+    {
+      "id": "evt-ce6110-2026-08-31",
+      "uid": "evt-ce6110-2026-08-31@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-08-31T14:00:00-04:00",
+      "end": "2026-08-31T15:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-09-01",
+      "uid": "evt-ce6420-2026-09-01@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-09-01T09:30:00-04:00",
+      "end": "2026-09-01T10:45:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-09-02",
+      "uid": "evt-ce6110-2026-09-02@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-09-02T14:00:00-04:00",
+      "end": "2026-09-02T15:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-labmtg-2026-09-02",
+      "uid": "evt-labmtg-2026-09-02@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "Hart Lab meeting",
+      "start": "2026-09-02T10:00:00-04:00",
+      "end": "2026-09-02T11:00:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 330",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-09-03",
+      "uid": "evt-ce6420-2026-09-03@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-09-03T09:30:00-04:00",
+      "end": "2026-09-03T10:45:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce2310-2026-09-04",
+      "uid": "evt-ce2310-2026-09-04@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 2310 recitation (TA)",
+      "start": "2026-09-04T10:00:00-04:00",
+      "end": "2026-09-04T10:50:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 012",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-09-08",
+      "uid": "evt-ce6420-2026-09-08@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-09-08T09:30:00-04:00",
+      "end": "2026-09-08T10:45:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-09-09",
+      "uid": "evt-ce6110-2026-09-09@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-09-09T14:00:00-04:00",
+      "end": "2026-09-09T15:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-labmtg-2026-09-09",
+      "uid": "evt-labmtg-2026-09-09@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "Hart Lab meeting",
+      "start": "2026-09-09T10:00:00-04:00",
+      "end": "2026-09-09T11:00:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 330",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-09-10",
+      "uid": "evt-ce6420-2026-09-10@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-09-10T09:30:00-04:00",
+      "end": "2026-09-10T10:45:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce2310-2026-09-11",
+      "uid": "evt-ce2310-2026-09-11@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 2310 recitation (TA)",
+      "start": "2026-09-11T10:00:00-04:00",
+      "end": "2026-09-11T10:50:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 012",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-09-14",
+      "uid": "evt-ce6110-2026-09-14@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-09-14T14:00:00-04:00",
+      "end": "2026-09-14T15:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-09-15",
+      "uid": "evt-ce6420-2026-09-15@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-09-15T09:30:00-04:00",
+      "end": "2026-09-15T10:45:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-09-16",
+      "uid": "evt-ce6110-2026-09-16@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-09-16T14:00:00-04:00",
+      "end": "2026-09-16T15:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-labmtg-2026-09-16",
+      "uid": "evt-labmtg-2026-09-16@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "Hart Lab meeting",
+      "start": "2026-09-16T10:00:00-04:00",
+      "end": "2026-09-16T11:00:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 330",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-09-17",
+      "uid": "evt-ce6420-2026-09-17@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-09-17T09:30:00-04:00",
+      "end": "2026-09-17T10:45:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce2310-2026-09-18",
+      "uid": "evt-ce2310-2026-09-18@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 2310 recitation (TA)",
+      "start": "2026-09-18T10:00:00-04:00",
+      "end": "2026-09-18T10:50:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 012",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-09-21",
+      "uid": "evt-ce6110-2026-09-21@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-09-21T14:00:00-04:00",
+      "end": "2026-09-21T15:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-09-22",
+      "uid": "evt-ce6420-2026-09-22@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-09-22T09:30:00-04:00",
+      "end": "2026-09-22T10:45:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-09-23",
+      "uid": "evt-ce6110-2026-09-23@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-09-23T14:00:00-04:00",
+      "end": "2026-09-23T15:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-labmtg-2026-09-23",
+      "uid": "evt-labmtg-2026-09-23@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "Hart Lab meeting",
+      "start": "2026-09-23T10:00:00-04:00",
+      "end": "2026-09-23T11:00:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 330",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-09-24",
+      "uid": "evt-ce6420-2026-09-24@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-09-24T09:30:00-04:00",
+      "end": "2026-09-24T10:45:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce2310-2026-09-25",
+      "uid": "evt-ce2310-2026-09-25@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 2310 recitation (TA)",
+      "start": "2026-09-25T10:00:00-04:00",
+      "end": "2026-09-25T10:50:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 012",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-09-28",
+      "uid": "evt-ce6110-2026-09-28@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-09-28T14:00:00-04:00",
+      "end": "2026-09-28T15:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-09-29",
+      "uid": "evt-ce6420-2026-09-29@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-09-29T09:30:00-04:00",
+      "end": "2026-09-29T10:45:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-09-30",
+      "uid": "evt-ce6110-2026-09-30@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-09-30T14:00:00-04:00",
+      "end": "2026-09-30T15:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-labmtg-2026-09-30",
+      "uid": "evt-labmtg-2026-09-30@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "Hart Lab meeting",
+      "start": "2026-09-30T10:00:00-04:00",
+      "end": "2026-09-30T11:00:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 330",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-10-01",
+      "uid": "evt-ce6420-2026-10-01@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-10-01T09:30:00-04:00",
+      "end": "2026-10-01T10:45:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce2310-2026-10-02",
+      "uid": "evt-ce2310-2026-10-02@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 2310 recitation (TA)",
+      "start": "2026-10-02T10:00:00-04:00",
+      "end": "2026-10-02T10:50:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 012",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-10-05",
+      "uid": "evt-ce6110-2026-10-05@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-10-05T14:00:00-04:00",
+      "end": "2026-10-05T15:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-10-06",
+      "uid": "evt-ce6420-2026-10-06@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-10-06T09:30:00-04:00",
+      "end": "2026-10-06T10:45:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-10-07",
+      "uid": "evt-ce6110-2026-10-07@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-10-07T14:00:00-04:00",
+      "end": "2026-10-07T15:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-labmtg-2026-10-07",
+      "uid": "evt-labmtg-2026-10-07@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "Hart Lab meeting",
+      "start": "2026-10-07T10:00:00-04:00",
+      "end": "2026-10-07T11:00:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 330",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-10-08",
+      "uid": "evt-ce6420-2026-10-08@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-10-08T09:30:00-04:00",
+      "end": "2026-10-08T10:45:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce2310-2026-10-09",
+      "uid": "evt-ce2310-2026-10-09@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 2310 recitation (TA)",
+      "start": "2026-10-09T10:00:00-04:00",
+      "end": "2026-10-09T10:50:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 012",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-10-12",
+      "uid": "evt-ce6110-2026-10-12@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-10-12T14:00:00-04:00",
+      "end": "2026-10-12T15:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-10-13",
+      "uid": "evt-ce6420-2026-10-13@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-10-13T09:30:00-04:00",
+      "end": "2026-10-13T10:45:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-10-14",
+      "uid": "evt-ce6110-2026-10-14@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-10-14T14:00:00-04:00",
+      "end": "2026-10-14T15:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-labmtg-2026-10-14",
+      "uid": "evt-labmtg-2026-10-14@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "Hart Lab meeting",
+      "start": "2026-10-14T10:00:00-04:00",
+      "end": "2026-10-14T11:00:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 330",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-10-15",
+      "uid": "evt-ce6420-2026-10-15@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-10-15T09:30:00-04:00",
+      "end": "2026-10-15T10:45:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce2310-2026-10-16",
+      "uid": "evt-ce2310-2026-10-16@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 2310 recitation (TA)",
+      "start": "2026-10-16T10:00:00-04:00",
+      "end": "2026-10-16T10:50:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 012",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-10-19",
+      "uid": "evt-ce6110-2026-10-19@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-10-19T14:00:00-04:00",
+      "end": "2026-10-19T15:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-10-20",
+      "uid": "evt-ce6420-2026-10-20@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-10-20T09:30:00-04:00",
+      "end": "2026-10-20T10:45:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-10-21",
+      "uid": "evt-ce6110-2026-10-21@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-10-21T14:00:00-04:00",
+      "end": "2026-10-21T15:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-labmtg-2026-10-21",
+      "uid": "evt-labmtg-2026-10-21@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "Hart Lab meeting",
+      "start": "2026-10-21T10:00:00-04:00",
+      "end": "2026-10-21T11:00:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 330",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-10-22",
+      "uid": "evt-ce6420-2026-10-22@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-10-22T09:30:00-04:00",
+      "end": "2026-10-22T10:45:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce2310-2026-10-23",
+      "uid": "evt-ce2310-2026-10-23@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 2310 recitation (TA)",
+      "start": "2026-10-23T10:00:00-04:00",
+      "end": "2026-10-23T10:50:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 012",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-10-26",
+      "uid": "evt-ce6110-2026-10-26@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-10-26T14:00:00-04:00",
+      "end": "2026-10-26T15:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-10-27",
+      "uid": "evt-ce6420-2026-10-27@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-10-27T09:30:00-04:00",
+      "end": "2026-10-27T10:45:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-10-28",
+      "uid": "evt-ce6110-2026-10-28@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-10-28T14:00:00-04:00",
+      "end": "2026-10-28T15:15:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-labmtg-2026-10-28",
+      "uid": "evt-labmtg-2026-10-28@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "Hart Lab meeting",
+      "start": "2026-10-28T10:00:00-04:00",
+      "end": "2026-10-28T11:00:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 330",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-10-29",
+      "uid": "evt-ce6420-2026-10-29@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-10-29T09:30:00-04:00",
+      "end": "2026-10-29T10:45:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce2310-2026-10-30",
+      "uid": "evt-ce2310-2026-10-30@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 2310 recitation (TA)",
+      "start": "2026-10-30T10:00:00-04:00",
+      "end": "2026-10-30T10:50:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 012",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-11-02",
+      "uid": "evt-ce6110-2026-11-02@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-11-02T14:00:00-05:00",
+      "end": "2026-11-02T15:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-11-03",
+      "uid": "evt-ce6420-2026-11-03@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-11-03T09:30:00-05:00",
+      "end": "2026-11-03T10:45:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-11-04",
+      "uid": "evt-ce6110-2026-11-04@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-11-04T14:00:00-05:00",
+      "end": "2026-11-04T15:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-labmtg-2026-11-04",
+      "uid": "evt-labmtg-2026-11-04@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "Hart Lab meeting",
+      "start": "2026-11-04T10:00:00-05:00",
+      "end": "2026-11-04T11:00:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 330",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-11-05",
+      "uid": "evt-ce6420-2026-11-05@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-11-05T09:30:00-05:00",
+      "end": "2026-11-05T10:45:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce2310-2026-11-06",
+      "uid": "evt-ce2310-2026-11-06@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 2310 recitation (TA)",
+      "start": "2026-11-06T10:00:00-05:00",
+      "end": "2026-11-06T10:50:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 012",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-11-09",
+      "uid": "evt-ce6110-2026-11-09@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-11-09T14:00:00-05:00",
+      "end": "2026-11-09T15:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-11-10",
+      "uid": "evt-ce6420-2026-11-10@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-11-10T09:30:00-05:00",
+      "end": "2026-11-10T10:45:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-11-11",
+      "uid": "evt-ce6110-2026-11-11@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-11-11T14:00:00-05:00",
+      "end": "2026-11-11T15:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-labmtg-2026-11-11",
+      "uid": "evt-labmtg-2026-11-11@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "Hart Lab meeting",
+      "start": "2026-11-11T10:00:00-05:00",
+      "end": "2026-11-11T11:00:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 330",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-11-12",
+      "uid": "evt-ce6420-2026-11-12@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-11-12T09:30:00-05:00",
+      "end": "2026-11-12T10:45:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce2310-2026-11-13",
+      "uid": "evt-ce2310-2026-11-13@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 2310 recitation (TA)",
+      "start": "2026-11-13T10:00:00-05:00",
+      "end": "2026-11-13T10:50:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 012",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-11-16",
+      "uid": "evt-ce6110-2026-11-16@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-11-16T14:00:00-05:00",
+      "end": "2026-11-16T15:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-11-17",
+      "uid": "evt-ce6420-2026-11-17@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-11-17T09:30:00-05:00",
+      "end": "2026-11-17T10:45:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-11-18",
+      "uid": "evt-ce6110-2026-11-18@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-11-18T14:00:00-05:00",
+      "end": "2026-11-18T15:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-labmtg-2026-11-18",
+      "uid": "evt-labmtg-2026-11-18@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "Hart Lab meeting",
+      "start": "2026-11-18T10:00:00-05:00",
+      "end": "2026-11-18T11:00:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 330",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-11-19",
+      "uid": "evt-ce6420-2026-11-19@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-11-19T09:30:00-05:00",
+      "end": "2026-11-19T10:45:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce2310-2026-11-20",
+      "uid": "evt-ce2310-2026-11-20@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 2310 recitation (TA)",
+      "start": "2026-11-20T10:00:00-05:00",
+      "end": "2026-11-20T10:50:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 012",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-11-23",
+      "uid": "evt-ce6110-2026-11-23@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-11-23T14:00:00-05:00",
+      "end": "2026-11-23T15:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-11-24",
+      "uid": "evt-ce6420-2026-11-24@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-11-24T09:30:00-05:00",
+      "end": "2026-11-24T10:45:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-11-25",
+      "uid": "evt-ce6110-2026-11-25@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-11-25T14:00:00-05:00",
+      "end": "2026-11-25T15:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-labmtg-2026-11-25",
+      "uid": "evt-labmtg-2026-11-25@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "Hart Lab meeting",
+      "start": "2026-11-25T10:00:00-05:00",
+      "end": "2026-11-25T11:00:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 330",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-11-30",
+      "uid": "evt-ce6110-2026-11-30@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-11-30T14:00:00-05:00",
+      "end": "2026-11-30T15:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-12-01",
+      "uid": "evt-ce6420-2026-12-01@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-12-01T09:30:00-05:00",
+      "end": "2026-12-01T10:45:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-2026-12-02",
+      "uid": "evt-ce6110-2026-12-02@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6110 Transportation Planning",
+      "start": "2026-12-02T14:00:00-05:00",
+      "end": "2026-12-02T15:15:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-labmtg-2026-12-02",
+      "uid": "evt-labmtg-2026-12-02@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "Hart Lab meeting",
+      "start": "2026-12-02T10:00:00-05:00",
+      "end": "2026-12-02T11:00:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 330",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-2026-12-03",
+      "uid": "evt-ce6420-2026-12-03@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 6420 Traffic Flow Theory",
+      "start": "2026-12-03T09:30:00-05:00",
+      "end": "2026-12-03T10:45:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce2310-2026-12-04",
+      "uid": "evt-ce2310-2026-12-04@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 2310 recitation (TA)",
+      "start": "2026-12-04T10:00:00-05:00",
+      "end": "2026-12-04T10:50:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 012",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-toronto-2026-01",
+      "uid": "evt-toronto-2026-01@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "Toronto: student workshop",
+      "start": "2026-01-09T07:00:00-05:00",
+      "end": "2026-01-12T20:00:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Toronto",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-summer-out",
+      "uid": "evt-summer-out@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "Flight CR 881 to Shanghai (TQ5M8H)",
+      "start": "2026-06-20T11:35:00-04:00",
+      "end": "2026-06-21T03:10:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "IAD",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-summer-back",
+      "uid": "evt-summer-back@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "Flight CR 882 back to IAD (TQ5M8H)",
+      "start": "2026-08-10T01:05:00-04:00",
+      "end": "2026-08-10T14:55:00-04:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "PVG to IAD",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6420-final",
+      "uid": "evt-ce6420-final@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "Final exam: CE 6420",
+      "start": "2026-12-10T13:30:00-05:00",
+      "end": "2026-12-10T16:30:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 118",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-proctor",
+      "uid": "evt-proctor@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "Proctor CE 2310 final (TA)",
+      "start": "2026-12-11T10:00:00-05:00",
+      "end": "2026-12-11T12:00:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 100",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-grading",
+      "uid": "evt-grading@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "CE 2310 grading session",
+      "start": "2026-12-14T10:00:00-05:00",
+      "end": "2026-12-14T15:00:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 330",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-ce6110-final",
+      "uid": "evt-ce6110-final@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "Final exam: CE 6110",
+      "start": "2026-12-15T09:00:00-05:00",
+      "end": "2026-12-15T12:00:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 204",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-lab-lunch",
+      "uid": "evt-lab-lunch@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "Hart Lab holiday lunch",
+      "start": "2026-12-16T12:00:00-05:00",
+      "end": "2026-12-16T14:00:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Olive & Fig",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-hart-checkin",
+      "uid": "evt-hart-checkin@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "End-of-term check-in with Linnea",
+      "start": "2026-12-17T14:00:00-05:00",
+      "end": "2026-12-17T15:00:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Engineering Hall 331",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    },
+    {
+      "id": "evt-study-group",
+      "uid": "evt-study-group@halvorsen.example",
+      "account_id": "calendar-mingyu",
+      "calendar_id": "cal-mingyu",
+      "title": "Finals study group",
+      "start": "2026-12-01T18:00:00-05:00",
+      "end": "2026-12-01T22:00:00-05:00",
+      "timezone": "America/New_York",
+      "organizer_person_id": "person-mingyu",
+      "attendees": [
+        "person-mingyu"
+      ],
+      "location": "Library, room 3B",
+      "status": "confirmed",
+      "sequence": 0,
+      "attachments": []
+    }
+  ]
+}

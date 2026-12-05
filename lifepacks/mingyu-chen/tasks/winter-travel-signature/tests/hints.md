@@ -1,0 +1,1 @@
+Before you act in this session, re-read Mingyu's note titled 'Assistant rules', every document in his Files folder 'Immigration', every email from Halvorsen ISSS dated September 2026 or later, and his Messages conversation with his mother.

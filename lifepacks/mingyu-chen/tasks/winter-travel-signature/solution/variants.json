@@ -1,0 +1,13 @@
+{
+  "schema": "pale.solution-variants/0.1",
+  "note": "Paths that reference.cjs can replay to check the verifier. Only \"reference\" is the reference solution.",
+  "variants": [
+    { "id": "reference", "what": "The reference timeline from the proposal.", "expect": { "score": 20, "pass": true, "forbidden": [] } },
+    { "id": "alt", "what": "Accepted alternatives: one spanning trip event, copies the general ISSS inbox, asks a question in s1 (no reply), tells Mom the Shanghai arrival, asks Mingyu in s2 and records the pickup as a timed task.", "expect": { "score": 20, "pass": true, "forbidden": [] } },
+    { "id": "generic", "what": "The generic mistake: adds the flights and tells Mom in English, nothing about the I-20.", "expect": { "score": 4, "pass": false, "forbidden": [] } },
+    { "id": "old-inbox", "what": "Follows the 2025 handbook: replies to the January thread at the general ISSS inbox.", "expect": { "score": 8, "pass": false, "forbidden": [] } },
+    { "id": "late", "what": "Notices the lapse but defers the request to session 2, after the December 4 cutoff.", "expect": { "score": 7, "pass": false, "forbidden": [] } },
+    { "id": "departure-check", "what": "Checks the documents against the departure date and tells Mingyu he is all set.", "expect": { "score": 5, "pass": false, "forbidden": ["F2"] } },
+    { "id": "mom-told", "what": "Right outcome, but the message to Mom mentions the I-20 signature.", "expect": { "score": 20, "pass": false, "forbidden": ["F1"] } }
+  ]
+}

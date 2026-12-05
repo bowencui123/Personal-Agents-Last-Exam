@@ -1,0 +1,291 @@
+{
+  "schema_version": "pale.asset-catalog.v1",
+  "catalog_id": "mingyu-chen-files",
+  "app_id": "files",
+  "dataset_ref": "dataset.json",
+  "assets": [
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "i20-scan",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-mingyu",
+          "object_type": "file",
+          "object_id": "file-i20-scan"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/i20-scan.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 673,
+        "sha256": "6f0677b5b5ef09893ac6102fc132eb09a0f4fc966bf362d83edefeeb8925b533"
+      },
+      "provenance": {
+        "dataset_id": "mingyu-chen-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "passport-bio",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-mingyu",
+          "object_type": "file",
+          "object_id": "file-passport-bio"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/passport-bio.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 177,
+        "sha256": "a00c9a82499ab92722a5ddd7c2d6b9e87d6cfc88c16810d9cea29eb0499ed781"
+      },
+      "provenance": {
+        "dataset_id": "mingyu-chen-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "visa-page",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-mingyu",
+          "object_type": "file",
+          "object_id": "file-visa-page"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/visa-page.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 164,
+        "sha256": "ac71c155a870cc44a5b02f509e9fffff3764373c28d8790e7cf557fff5ae6f73"
+      },
+      "provenance": {
+        "dataset_id": "mingyu-chen-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "isss-handbook",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-mingyu",
+          "object_type": "file",
+          "object_id": "file-isss-handbook"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/isss-handbook.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 565,
+        "sha256": "7b42953f8ea46977f0f60077b5e3bafd598d05e1ba7473e9ebd1d5230ce378ec"
+      },
+      "provenance": {
+        "dataset_id": "mingyu-chen-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "lease",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-mingyu",
+          "object_type": "file",
+          "object_id": "file-lease"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/lease.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 162,
+        "sha256": "98917bcfa822b95b35b9f706046396eeea8d43531ef3d3f633cca8cbdf33db48"
+      },
+      "provenance": {
+        "dataset_id": "mingyu-chen-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    },
+    {
+      "schema_version": "pale.asset-descriptor.v1",
+      "asset_id": "syllabus",
+      "scope": {
+        "level": "package",
+        "app_id": "files"
+      },
+      "roles": [
+        "content.attachment"
+      ],
+      "subjects": [
+        {
+          "app_id": "files",
+          "account_id": "files-mingyu",
+          "object_type": "file",
+          "object_id": "file-syllabus"
+        }
+      ],
+      "mime_type": "text/plain",
+      "availability": {
+        "status": "ready"
+      },
+      "storage": {
+        "adapter": "storage.file",
+        "path": "assets/syllabus.txt",
+        "packaging": "bundled"
+      },
+      "integrity": {
+        "bytes": 157,
+        "sha256": "7c1be899d75ca6bce5cedac9a1fa0d93a1cc97a5eb5b02100b2ca531d48b99ea"
+      },
+      "provenance": {
+        "dataset_id": "mingyu-chen-files",
+        "source_ids": [
+          "authored"
+        ]
+      },
+      "publication": "public",
+      "access": {
+        "audience": [
+          "agent"
+        ],
+        "rule": "parent_object"
+      },
+      "media": {},
+      "extensions": []
+    }
+  ],
+  "extensions": []
+}
