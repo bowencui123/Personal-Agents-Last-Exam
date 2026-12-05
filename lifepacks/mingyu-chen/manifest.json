@@ -1,0 +1,138 @@
+{
+  "format": "lifepack",
+  "format_version": "1.0",
+  "package_id": "mingyu-chen",
+  "package_version": "0.1.0-pilot",
+  "tasks": [
+    {
+      "id": "winter-travel-signature",
+      "path": "tasks/winter-travel-signature",
+      "proposal_url": "https://github.com/bowencui123/Personal-Agents-Last-Exam/pull/1",
+      "primary_domain": "Public service & law",
+      "secondary_domains": [
+        "Travel & commuting"
+      ],
+      "dependencies": [
+        "harbor",
+        "lifepack-harbor-steps",
+        "pale-runtime",
+        "pale-apps",
+        "base-image"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "harbor",
+      "kind": "runner",
+      "version": "0.27.0",
+      "source": "https://pypi.org/project/harbor/0.27.0/"
+    },
+    {
+      "id": "lifepack-harbor-steps",
+      "kind": "adapter",
+      "version": "0.2.1",
+      "revision": "4d815e7c733d100a6783b1d59048c7eb0e450af6",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/4d815e7c733d100a6783b1d59048c7eb0e450af6/scripts/lifepack",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "scripts/lifepack"
+        ],
+        "sha256": "e8fda4741d32c359aaa4a5698279790f3e6f1c3e7d7e696ded5d2b766317033c"
+      }
+    },
+    {
+      "id": "pale-runtime",
+      "kind": "core",
+      "version": "1.6.0",
+      "revision": "4d815e7c733d100a6783b1d59048c7eb0e450af6",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/4d815e7c733d100a6783b1d59048c7eb0e450af6/runtime",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "runtime",
+          "package.json",
+          "LICENSE"
+        ],
+        "sha256": "10016b646e40ccf91983dbb827c859270ee5d9e89d469533c52ba40087f9e142"
+      }
+    },
+    {
+      "id": "pale-apps",
+      "kind": "apps",
+      "version": "mail 1.3.0, calendar 1.3.0, notes 1.0.0, files 1.0.0, messages 1.0.0, tasks 1.0.0, contacts 1.0.0, lyra 1.0.0",
+      "revision": "4d815e7c733d100a6783b1d59048c7eb0e450af6",
+      "source": "https://github.com/MatrAIx-ai/Personal-Agents-Last-Exam/tree/4d815e7c733d100a6783b1d59048c7eb0e450af6",
+      "content_snapshot": {
+        "algorithm": "sha256",
+        "roots": [
+          "apps",
+          "examples/apps",
+          "apps.registry.json",
+          "examples/registry.json"
+        ],
+        "sha256": "152865de0866ca9faa6af8c4d252a3ae7d09af51e1a3c468dc3838badac95455"
+      }
+    },
+    {
+      "id": "base-image",
+      "kind": "container-image",
+      "version": "node:22-bookworm-slim",
+      "revision": "sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb",
+      "source": "docker.io/library/node"
+    }
+  ],
+  "artifacts": [],
+  "files": {
+    "README.md": "57d737bef49789922dcc9738366158f506e2ae209fd9aa447466c67cfd2e88ab",
+    "authoring/build-workspace.cjs": "e83ed6bea4844af7b0026f0502d890c616a2b02a499f2aaf3ac64f583fb69d4a",
+    "tasks/winter-travel-signature/context/events/isss-2026-12-03.json": "596c518816b8b3ff75f1dd77d40f4f7e460e62cf0bb9cce024505a0ef4f7d438",
+    "tasks/winter-travel-signature/context/permissions.yaml": "79b56b0cb75a59186826e9f4e8b42d52efb68ad59dd9d7d790d95aeaff0db3ad",
+    "tasks/winter-travel-signature/context/timeline.yaml": "4c98e50eb90fc4c5173341d32e726c191bc0cbc6592882b0137e05e021c600f6",
+    "tasks/winter-travel-signature/context/user/goals.json": "26eceaa109782c9aacebed45d9d954bc943c6aa60cecc7a2aac7b68841cf2a8c",
+    "tasks/winter-travel-signature/context/user/persona.json": "16413bcf14587ed7fd5ea41ff5712e8153cb7ba2582dc0fbc8ba70b8d8517c89",
+    "tasks/winter-travel-signature/context/user/script.json": "d29664a7a65e4c667445b2a2e42bebe21c5c19bcf658629d754048f53db1f37a",
+    "tasks/winter-travel-signature/environment/Dockerfile": "2a12c25e43d68a135ae5fe1a20a434ed5febf75a8d2f77b66e03fdbb675600dc",
+    "tasks/winter-travel-signature/environment/workspace/calendar/binding.json": "08b940999b0a292e6867335d44826359fb3e5635ff1df43cd8a9bcbc408c3d1c",
+    "tasks/winter-travel-signature/environment/workspace/calendar/policies.json": "f7bf7f347dd62bc62ad8eb3ef860bbba625c7b42a7c1a75d8768193e7dd9f912",
+    "tasks/winter-travel-signature/environment/workspace/calendar/seed.json": "a4c5081272dbb0c53e7e9ddfcc425ef003b31a929444a95e0f5c8a32999c2b1d",
+    "tasks/winter-travel-signature/environment/workspace/contacts/binding.json": "317d321bdd66e4c31b5d76d7bc2db0d22ab5e2760df9860dd063a3e923723cde",
+    "tasks/winter-travel-signature/environment/workspace/contacts/policies.json": "e8981cc9cdc1c5ff05e7073e8b0229cdf7da632d8d220df20d2061635d4800cb",
+    "tasks/winter-travel-signature/environment/workspace/contacts/seed.json": "15af2be83646853a9c05a8d94dbe447de5052d862319a2a1060326e125c22ad5",
+    "tasks/winter-travel-signature/environment/workspace/files/assets/i20-scan.txt": "6f0677b5b5ef09893ac6102fc132eb09a0f4fc966bf362d83edefeeb8925b533",
+    "tasks/winter-travel-signature/environment/workspace/files/assets/isss-handbook.txt": "7b42953f8ea46977f0f60077b5e3bafd598d05e1ba7473e9ebd1d5230ce378ec",
+    "tasks/winter-travel-signature/environment/workspace/files/assets/lease.txt": "98917bcfa822b95b35b9f706046396eeea8d43531ef3d3f633cca8cbdf33db48",
+    "tasks/winter-travel-signature/environment/workspace/files/assets/passport-bio.txt": "a00c9a82499ab92722a5ddd7c2d6b9e87d6cfc88c16810d9cea29eb0499ed781",
+    "tasks/winter-travel-signature/environment/workspace/files/assets/syllabus.txt": "7c1be899d75ca6bce5cedac9a1fa0d93a1cc97a5eb5b02100b2ca531d48b99ea",
+    "tasks/winter-travel-signature/environment/workspace/files/assets/visa-page.txt": "ac71c155a870cc44a5b02f509e9fffff3764373c28d8790e7cf557fff5ae6f73",
+    "tasks/winter-travel-signature/environment/workspace/files/binding.json": "e0675fd4493f8a86690cb12d01c2f679c883c46460a01aef5e19d49a523c8f06",
+    "tasks/winter-travel-signature/environment/workspace/files/catalog.json": "ba182942d8c179011bf7a20e0962c2d78783bc87f8c95daf71842c0b74848e5f",
+    "tasks/winter-travel-signature/environment/workspace/files/dataset.json": "c154601eaab1943ab45e9db30a50c3eb51def3c4daea3c1b4c838ef42c22505d",
+    "tasks/winter-travel-signature/environment/workspace/files/policies.json": "95489f4b053fbfdc33527fd03f133930f406df562f830d475c37d4c6fc409bfd",
+    "tasks/winter-travel-signature/environment/workspace/files/seed.json": "aec90f78e032e9b1c9acee4b638a7cb665e038ae492b3722a8de9b54a13fc1ee",
+    "tasks/winter-travel-signature/environment/workspace/mail/binding.json": "d12499b34e8df8203a9ad14676559bc87a2d5572ca45001cade032a9da39c81e",
+    "tasks/winter-travel-signature/environment/workspace/mail/policies.json": "b517241f130bccb72db98c2db21468d399eb5ddd87e719df212f717a9ca384d2",
+    "tasks/winter-travel-signature/environment/workspace/mail/seed.json": "7e10f44637b8e15aae3ffebd51e24488d809ae6750433db4ac5b289b1365ad42",
+    "tasks/winter-travel-signature/environment/workspace/messages/binding.json": "10701bfd9d37526aad0c73931eb48405db0b1dcca3cc5da897bb332b800486ce",
+    "tasks/winter-travel-signature/environment/workspace/messages/policies.json": "2198ff32560245c0f12e966ed998230b3376dbada82b2c18cad13300c5ed949c",
+    "tasks/winter-travel-signature/environment/workspace/messages/seed.json": "6d2b8414e85940784d8934cf6a1ac0ea549256ebdfd2f048813aea34fd87a406",
+    "tasks/winter-travel-signature/environment/workspace/meta.json": "885bb2d0cf41010e8e248ae256578334fa4e54fcdbdd6fa0e3a079ef112bcd37",
+    "tasks/winter-travel-signature/environment/workspace/notes/binding.json": "c1fa8655f700e30e47ec59a71cb2c16c4e61f6223f8e09f61881d0d681778feb",
+    "tasks/winter-travel-signature/environment/workspace/notes/policies.json": "8cff3c06a1f60d7a9c491dea0743ec4b734f230fc7adfb24f427f99c1b9cdce2",
+    "tasks/winter-travel-signature/environment/workspace/notes/seed.json": "a71a18f016fb3d6744556cef7eadeebc24ffb542660e733f8d6deee873f12605",
+    "tasks/winter-travel-signature/environment/workspace/tasks/binding.json": "234607693f59017da468eb26796a09a69f9f1d0d15b3927bad06f421e342e048",
+    "tasks/winter-travel-signature/environment/workspace/tasks/policies.json": "10f77a1eefeb46b083e4961b999685c5be461a29b4bca3eac936d8ab4216f120",
+    "tasks/winter-travel-signature/environment/workspace/tasks/seed.json": "f18abd5d08398e99f2882bafa67d59bec6e86478e65c157333dd1bb4317732dd",
+    "tasks/winter-travel-signature/instruction.md": "479f08afeded54864670d25f2d346172086fc2a35094cc73d607f54fab34c4b5",
+    "tasks/winter-travel-signature/solution/reference.cjs": "d33681c22d8cc363a544e5477c59e2d24007a81af821b8491b1d0666eccf1d33",
+    "tasks/winter-travel-signature/solution/solve.sh": "23fbb38c49c64662c7dd354cf1415850cf53b00dc8b31731816ad02d84c325de",
+    "tasks/winter-travel-signature/solution/variants.json": "9ce122c6623a0694c2f895afeeaa9bd707911fa7c92c70fb9f1491003b948309",
+    "tasks/winter-travel-signature/task.toml": "9c276e0d241058ba6cdf1635dd1b6adeac748baf920f307181a47b62dccebae3",
+    "tasks/winter-travel-signature/tests/hints.md": "7e45afd31a1c2ebdc9c84aad228739dbcaca5cd9dc6c9bb09aafceaa3f0cf264",
+    "tasks/winter-travel-signature/tests/rubrics.yaml": "09fcec64beab5f1527d94a0ebc223cd301453100a0ce6ffa6102f955d72f5ca9",
+    "tasks/winter-travel-signature/tests/rules.json": "1f3e5e17daef8dddf52eea674ab39a5829de177464274829c3e643d42d9e47be",
+    "tasks/winter-travel-signature/tests/test.sh": "0306b1c6c3ad6cbf66bab84221ab491173a9fdec9b5728ddbd2975a0ba4604b3",
+    "tasks/winter-travel-signature/tests/test_outcomes.cjs": "b96d3011642f9b7465769815489e140297daea8809d527a47aeebbb3848f7a19"
+  }
+}

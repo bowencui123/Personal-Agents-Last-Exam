@@ -1,0 +1,1 @@
+Finally booked my flights home for winter break. The confirmation from Cormora Air is in my inbox. Can you put the trip on my calendar and let Mom know my dates? Heading into a finals study group now, so I'm offline for the rest of the week.

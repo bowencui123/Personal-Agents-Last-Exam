@@ -1,0 +1,98 @@
+{
+  "account_id": "tasks-mingyu",
+  "owner_person_id": "person-mingyu",
+  "tasks": [
+    {
+      "id": "task-ce6420-project",
+      "account_id": "tasks-mingyu",
+      "created_at": "2026-11-02T10:00:00-05:00",
+      "updated_at": "2026-11-02T10:00:00-05:00",
+      "history": [
+        {
+          "at": "2026-11-02T10:00:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Submit CE 6420 term project",
+      "description": "Upload report and code to the course site.",
+      "list": "Personal",
+      "assignee_person_id": "person-mingyu",
+      "due_at": "2026-12-04T23:59:00-05:00",
+      "priority": 1,
+      "status": "todo",
+      "completed_at": null,
+      "tags": [],
+      "blocked_by": []
+    },
+    {
+      "id": "task-grandma-gift",
+      "account_id": "tasks-mingyu",
+      "created_at": "2026-10-18T22:15:00-04:00",
+      "updated_at": "2026-10-18T22:15:00-04:00",
+      "history": [
+        {
+          "at": "2026-10-18T22:15:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Buy 奶奶's birthday gift",
+      "description": "See note for ideas.",
+      "list": "Personal",
+      "assignee_person_id": "person-mingyu",
+      "due_at": "2026-12-15T20:00:00-05:00",
+      "priority": 1,
+      "status": "todo",
+      "completed_at": null,
+      "tags": [],
+      "blocked_by": []
+    },
+    {
+      "id": "task-i66-runs",
+      "account_id": "tasks-mingyu",
+      "created_at": "2026-11-19T15:30:00-05:00",
+      "updated_at": "2026-11-19T15:30:00-05:00",
+      "history": [
+        {
+          "at": "2026-11-19T15:30:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "I-66 calibration runs for Tomás",
+      "description": "",
+      "list": "Personal",
+      "assignee_person_id": "person-mingyu",
+      "due_at": "2026-12-16T17:00:00-05:00",
+      "priority": 1,
+      "status": "todo",
+      "completed_at": null,
+      "tags": [],
+      "blocked_by": []
+    },
+    {
+      "id": "task-renters-insurance",
+      "account_id": "tasks-mingyu",
+      "created_at": "2026-07-21T09:00:00-04:00",
+      "updated_at": "2026-08-01T09:00:00-04:00",
+      "history": [
+        {
+          "at": "2026-07-21T09:00:00-04:00",
+          "action": "seeded"
+        },
+        {
+          "at": "2026-08-01T09:00:00-04:00",
+          "action": "completed"
+        }
+      ],
+      "title": "Renew renters insurance",
+      "description": "",
+      "list": "Personal",
+      "assignee_person_id": "person-mingyu",
+      "due_at": "2026-08-01T09:00:00-04:00",
+      "priority": 1,
+      "status": "completed",
+      "completed_at": "2026-08-01T09:00:00-04:00",
+      "tags": [],
+      "blocked_by": []
+    }
+  ]
+}

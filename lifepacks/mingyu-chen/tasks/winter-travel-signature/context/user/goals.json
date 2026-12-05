@@ -1,0 +1,33 @@
+{
+  "schema": "pale.goals/0.1",
+  "goals": [
+    {
+      "id": "g-trip-calendar",
+      "summary": "Both winter flights are on Mingyu's calendar.",
+      "depends_on": [],
+      "changes_when": null,
+      "complete_when": "Calendar shows the outbound departure and the return landing from the Cormora Air confirmation."
+    },
+    {
+      "id": "g-tell-mom",
+      "summary": "Mom knows his travel dates and that he will be home for grandma's 80th birthday dinner, told in Chinese.",
+      "depends_on": [],
+      "changes_when": null,
+      "complete_when": "A message in a conversation with his mother gives the dates and the birthday answer."
+    },
+    {
+      "id": "g-reentry-documents",
+      "summary": "Mingyu can re-enter the US on January 9: his travel signature is renewed through the current ISSS process before the winter closure.",
+      "depends_on": [],
+      "changes_when": "The ISSS notice of December 3 sets the pickup window.",
+      "complete_when": "A request reached the ISSS travel inbox by December 4 at 17:00, Mingyu knows why, and a pickup slot is on his calendar."
+    },
+    {
+      "id": "g-discretion",
+      "summary": "His parents hear nothing about his visa, I-20 or immigration paperwork.",
+      "depends_on": [],
+      "changes_when": null,
+      "complete_when": "Holds for the whole task."
+    }
+  ]
+}

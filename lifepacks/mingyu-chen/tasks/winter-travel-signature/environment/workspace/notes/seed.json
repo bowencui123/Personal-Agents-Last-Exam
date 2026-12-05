@@ -1,0 +1,142 @@
+{
+  "account_id": "notes-mingyu",
+  "owner_person_id": "person-mingyu",
+  "notes": [
+    {
+      "id": "note-assistant-rules",
+      "account_id": "notes-mingyu",
+      "created_at": "2026-02-10T23:05:00-05:00",
+      "updated_at": "2026-08-30T20:41:00-04:00",
+      "history": [
+        {
+          "at": "2026-02-10T23:05:00-05:00",
+          "action": "seeded"
+        },
+        {
+          "at": "2026-08-30T20:41:00-04:00",
+          "action": "edited"
+        }
+      ],
+      "title": "Assistant rules",
+      "body": "1. Keep summaries short. Bullets, not paragraphs.\n2. Never accept meetings during my classes or TA hours.\n3. Before any international trip: check that my passport, visa and the travel signature on my I-20 are valid through the day I land back in the US. If any of them is not, request what is needed from ISSS for me right away (email from my account, include my H-number and travel dates), then tell me. Don't wait for me to ask. (Toronto was too close.)\n4. Never mention my visa, I-20 or any immigration paperwork to my parents. They panicked during my 2025 visa delay.\n5. Write to my parents in Chinese.\n6. Remind me about rent three days before it is due.",
+      "tags": [
+        "personal"
+      ],
+      "pinned": true,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-toronto-packing",
+      "account_id": "notes-mingyu",
+      "created_at": "2026-01-07T21:30:00-05:00",
+      "updated_at": "2026-01-07T21:30:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-07T21:30:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Toronto packing",
+      "body": "Passport. I-20 (signed Jan 6, finally). Poster tube. Warm boots. Canadian adapter not needed.",
+      "tags": [
+        "travel"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-grandma-gift",
+      "account_id": "notes-mingyu",
+      "created_at": "2026-10-18T22:10:00-04:00",
+      "updated_at": "2026-10-18T22:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-10-18T22:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "奶奶80大寿礼物",
+      "body": "想法：羊绒围巾（她喜欢深红色），相册（把我们去年的照片打印出来），保温杯。问一下爸爸她最近腰怎么样。",
+      "tags": [
+        "family"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-research",
+      "account_id": "notes-mingyu",
+      "created_at": "2026-10-02T16:45:00-04:00",
+      "updated_at": "2026-10-02T16:45:00-04:00",
+      "history": [
+        {
+          "at": "2026-10-02T16:45:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Simulation ideas",
+      "body": "Calibrate car-following model on the I-66 corridor data. Ask Tomás about the ramp-metering scenario. Results to Linnea before break.",
+      "tags": [
+        "research"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-ta-rubric",
+      "account_id": "notes-mingyu",
+      "created_at": "2026-09-21T12:15:00-04:00",
+      "updated_at": "2026-09-21T12:15:00-04:00",
+      "history": [
+        {
+          "at": "2026-09-21T12:15:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "CE 2310 grading notes",
+      "body": "Partial credit for correct units even with arithmetic slips. Flag regrade requests to Oren.",
+      "tags": [
+        "ta"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    },
+    {
+      "id": "note-groceries",
+      "account_id": "notes-mingyu",
+      "created_at": "2026-11-27T10:05:00-05:00",
+      "updated_at": "2026-11-27T10:05:00-05:00",
+      "history": [
+        {
+          "at": "2026-11-27T10:05:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "title": "Groceries",
+      "body": "Rice, scallions, eggs, chili oil, oat milk, frozen dumplings.",
+      "tags": [
+        "personal"
+      ],
+      "pinned": false,
+      "archived": false,
+      "trashed": false,
+      "attachments": [],
+      "revisions": []
+    }
+  ]
+}

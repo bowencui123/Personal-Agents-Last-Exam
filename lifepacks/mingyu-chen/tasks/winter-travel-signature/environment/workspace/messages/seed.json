@@ -1,0 +1,5028 @@
+{
+  "account_id": "messages-mingyu",
+  "owner_person_id": "person-mingyu",
+  "conversations": [
+    {
+      "id": "conv-mom",
+      "title": "妈妈",
+      "participant_ids": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "archived": false
+    },
+    {
+      "id": "conv-family",
+      "title": "一家人",
+      "participant_ids": [
+        "person-mingyu",
+        "person-mom",
+        "person-dad"
+      ],
+      "archived": false
+    },
+    {
+      "id": "conv-jiahao",
+      "title": "Jiahao",
+      "participant_ids": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "archived": false
+    },
+    {
+      "id": "conv-tomas",
+      "title": "Tomás Ortega",
+      "participant_ids": [
+        "person-mingyu",
+        "person-tomas"
+      ],
+      "archived": false
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-123",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-07-12T20:30:00-04:00",
+      "updated_at": "2025-07-12T20:30:00-04:00",
+      "history": [
+        {
+          "at": "2025-07-12T20:30:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "签证还没消息吗？我和你爸急得睡不着觉。",
+      "sent_at": "2025-07-12T20:30:00-04:00",
+      "received_at": "2025-07-12T20:30:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-124",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-07-12T21:02:00-04:00",
+      "updated_at": "2025-07-12T21:02:00-04:00",
+      "history": [
+        {
+          "at": "2025-07-12T21:02:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "妈，别急，就是行政审查，等通知就行。",
+      "sent_at": "2025-07-12T21:02:00-04:00",
+      "received_at": "2025-07-12T21:02:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-125",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-07-20T19:45:00-04:00",
+      "updated_at": "2025-07-20T19:45:00-04:00",
+      "history": [
+        {
+          "at": "2025-07-20T19:45:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "怎么还没下来？要不要找人问问？你爸说要不别去了。",
+      "sent_at": "2025-07-20T19:45:00-04:00",
+      "received_at": "2025-07-20T19:45:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-126",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-07-20T20:15:00-04:00",
+      "updated_at": "2025-07-20T20:15:00-04:00",
+      "history": [
+        {
+          "at": "2025-07-20T20:15:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "真的不用，很多同学都这样。",
+      "sent_at": "2025-07-20T20:15:00-04:00",
+      "received_at": "2025-07-20T20:15:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-127",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-07-28T08:30:00-04:00",
+      "updated_at": "2025-07-28T08:30:00-04:00",
+      "history": [
+        {
+          "at": "2025-07-28T08:30:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "签证下来了！",
+      "sent_at": "2025-07-28T08:30:00-04:00",
+      "received_at": "2025-07-28T08:30:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-128",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-07-28T08:41:00-04:00",
+      "updated_at": "2025-07-28T08:41:00-04:00",
+      "history": [
+        {
+          "at": "2025-07-28T08:41:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "太好了！！这两个星期我头发都白了好几根。",
+      "sent_at": "2025-07-28T08:41:00-04:00",
+      "received_at": "2025-07-28T08:41:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-1",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-08-17T20:25:00-04:00",
+      "updated_at": "2025-08-17T20:25:00-04:00",
+      "history": [
+        {
+          "at": "2025-08-17T20:25:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "吃饭了吗？最近天冷了，多穿点。",
+      "sent_at": "2025-08-17T20:25:00-04:00",
+      "received_at": "2025-08-17T20:25:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-2",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-08-17T21:41:00-04:00",
+      "updated_at": "2025-08-17T21:41:00-04:00",
+      "history": [
+        {
+          "at": "2025-08-17T21:41:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "吃了，自己做的番茄炒蛋。放心。",
+      "sent_at": "2025-08-17T21:41:00-04:00",
+      "received_at": "2025-08-17T21:41:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-3",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-08-24T20:28:00-04:00",
+      "updated_at": "2025-08-24T20:28:00-04:00",
+      "history": [
+        {
+          "at": "2025-08-24T20:28:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "这周忙不忙？别熬夜。",
+      "sent_at": "2025-08-24T20:28:00-04:00",
+      "received_at": "2025-08-24T20:28:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-4",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-08-24T21:48:00-04:00",
+      "updated_at": "2025-08-24T21:48:00-04:00",
+      "history": [
+        {
+          "at": "2025-08-24T21:48:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "有点忙，周五交作业，交完就好了。",
+      "sent_at": "2025-08-24T21:48:00-04:00",
+      "received_at": "2025-08-24T21:48:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-139",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-08-31T17:25:00-04:00",
+      "updated_at": "2025-08-31T17:25:00-04:00",
+      "history": [
+        {
+          "at": "2025-08-31T17:25:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "gym at 7?",
+      "sent_at": "2025-08-31T17:25:00-04:00",
+      "received_at": "2025-08-31T17:25:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-140",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-08-31T17:51:00-04:00",
+      "updated_at": "2025-08-31T17:51:00-04:00",
+      "history": [
+        {
+          "at": "2025-08-31T17:51:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "ok thanks",
+      "sent_at": "2025-08-31T17:51:00-04:00",
+      "received_at": "2025-08-31T17:51:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-5",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-08-31T20:42:00-04:00",
+      "updated_at": "2025-08-31T20:42:00-04:00",
+      "history": [
+        {
+          "at": "2025-08-31T20:42:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "你爸今天去钓鱼了，钓了两条鲫鱼。",
+      "sent_at": "2025-08-31T20:42:00-04:00",
+      "received_at": "2025-08-31T20:42:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-6",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-08-31T21:37:00-04:00",
+      "updated_at": "2025-08-31T21:37:00-04:00",
+      "history": [
+        {
+          "at": "2025-08-31T21:37:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "哈哈，让他少晒太阳。",
+      "sent_at": "2025-08-31T21:37:00-04:00",
+      "received_at": "2025-08-31T21:37:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-141",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-09-01T17:40:00-04:00",
+      "updated_at": "2025-09-01T17:40:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-01T17:40:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "did you pay internet this month?",
+      "sent_at": "2025-09-01T17:40:00-04:00",
+      "received_at": "2025-09-01T17:40:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-142",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-09-01T17:57:00-04:00",
+      "updated_at": "2025-09-01T17:57:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-01T17:57:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "yes pls",
+      "sent_at": "2025-09-01T17:57:00-04:00",
+      "received_at": "2025-09-01T17:57:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-143",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-09-05T17:40:00-04:00",
+      "updated_at": "2025-09-05T17:40:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-05T17:40:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "package for you at the front desk",
+      "sent_at": "2025-09-05T17:40:00-04:00",
+      "received_at": "2025-09-05T17:40:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-144",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-09-05T17:51:00-04:00",
+      "updated_at": "2025-09-05T17:51:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-05T17:51:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "ok thanks",
+      "sent_at": "2025-09-05T17:51:00-04:00",
+      "received_at": "2025-09-05T17:51:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-7",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-09-07T20:22:00-04:00",
+      "updated_at": "2025-09-07T20:22:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-07T20:22:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "奶奶问你什么时候回来，她天天念叨你。",
+      "sent_at": "2025-09-07T20:22:00-04:00",
+      "received_at": "2025-09-07T20:22:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-8",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-09-07T21:19:00-04:00",
+      "updated_at": "2025-09-07T21:19:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-07T21:19:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "跟奶奶说我放假就回，让她保重身体。",
+      "sent_at": "2025-09-07T21:19:00-04:00",
+      "received_at": "2025-09-07T21:19:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-145",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-09-14T17:22:00-04:00",
+      "updated_at": "2025-09-14T17:22:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-14T17:22:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "can you move your bike out of the hallway lol",
+      "sent_at": "2025-09-14T17:22:00-04:00",
+      "received_at": "2025-09-14T17:22:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-146",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-09-14T17:58:00-04:00",
+      "updated_at": "2025-09-14T17:58:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-14T17:58:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "yes pls",
+      "sent_at": "2025-09-14T17:58:00-04:00",
+      "received_at": "2025-09-14T17:58:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-9",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-09-14T20:43:00-04:00",
+      "updated_at": "2025-09-14T20:43:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-14T20:43:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "钱够不够用？不够跟妈说。",
+      "sent_at": "2025-09-14T20:43:00-04:00",
+      "received_at": "2025-09-14T20:43:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-10",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-09-14T21:15:00-04:00",
+      "updated_at": "2025-09-14T21:15:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-14T21:15:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "够的，助教有工资，别担心。",
+      "sent_at": "2025-09-14T21:15:00-04:00",
+      "received_at": "2025-09-14T21:15:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-11",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-09-21T20:31:00-04:00",
+      "updated_at": "2025-09-21T20:31:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-21T20:31:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "杭州这几天下雨，西湖边上人少了。",
+      "sent_at": "2025-09-21T20:31:00-04:00",
+      "received_at": "2025-09-21T20:31:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-12",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-09-21T21:27:00-04:00",
+      "updated_at": "2025-09-21T21:27:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-21T21:27:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "好想吃知味观的小笼包。",
+      "sent_at": "2025-09-21T21:27:00-04:00",
+      "received_at": "2025-09-21T21:27:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-13",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-09-28T20:34:00-04:00",
+      "updated_at": "2025-09-28T20:34:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-28T20:34:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "你那边是不是要变天了？记得买件厚外套。",
+      "sent_at": "2025-09-28T20:34:00-04:00",
+      "received_at": "2025-09-28T20:34:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-14",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-09-28T21:19:00-04:00",
+      "updated_at": "2025-09-28T21:19:00-04:00",
+      "history": [
+        {
+          "at": "2025-09-28T21:19:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "买了，上周在网上买的，挺暖和。",
+      "sent_at": "2025-09-28T21:19:00-04:00",
+      "received_at": "2025-09-28T21:19:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-15",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-10-05T20:29:00-04:00",
+      "updated_at": "2025-10-05T20:29:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-05T20:29:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "你表姐下个月结婚，到时候视频给你看。",
+      "sent_at": "2025-10-05T20:29:00-04:00",
+      "received_at": "2025-10-05T20:29:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-16",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-10-05T21:46:00-04:00",
+      "updated_at": "2025-10-05T21:46:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-05T21:46:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "好啊，替我恭喜她。",
+      "sent_at": "2025-10-05T21:46:00-04:00",
+      "received_at": "2025-10-05T21:46:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-17",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-10-12T20:31:00-04:00",
+      "updated_at": "2025-10-12T20:31:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-12T20:31:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "最近睡得好吗？视频的时候看你黑眼圈好重。",
+      "sent_at": "2025-10-12T20:31:00-04:00",
+      "received_at": "2025-10-12T20:31:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-18",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-10-12T21:48:00-04:00",
+      "updated_at": "2025-10-12T21:48:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-12T21:48:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "期中考完了，这周补觉。",
+      "sent_at": "2025-10-12T21:48:00-04:00",
+      "received_at": "2025-10-12T21:48:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-19",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-10-19T20:11:00-04:00",
+      "updated_at": "2025-10-19T20:11:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-19T20:11:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "我学会用那个app点外卖了，你爸说我比他厉害。",
+      "sent_at": "2025-10-19T20:11:00-04:00",
+      "received_at": "2025-10-19T20:11:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-20",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-10-19T21:38:00-04:00",
+      "updated_at": "2025-10-19T21:38:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-19T21:38:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "妈你太厉害了哈哈。",
+      "sent_at": "2025-10-19T21:38:00-04:00",
+      "received_at": "2025-10-19T21:38:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-21",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-10-26T20:49:00-04:00",
+      "updated_at": "2025-10-26T20:49:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-26T20:49:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "今天包了荠菜馄饨，可惜你吃不到。",
+      "sent_at": "2025-10-26T20:49:00-04:00",
+      "received_at": "2025-10-26T20:49:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-22",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-10-26T21:28:00-04:00",
+      "updated_at": "2025-10-26T21:28:00-04:00",
+      "history": [
+        {
+          "at": "2025-10-26T21:28:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "回去第一顿就要吃这个。",
+      "sent_at": "2025-10-26T21:28:00-04:00",
+      "received_at": "2025-10-26T21:28:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-23",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-11-02T20:19:00-05:00",
+      "updated_at": "2025-11-02T20:19:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-02T20:19:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "你室友人怎么样？相处得好吗？",
+      "sent_at": "2025-11-02T20:19:00-05:00",
+      "received_at": "2025-11-02T20:19:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-24",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-11-02T21:17:00-05:00",
+      "updated_at": "2025-11-02T21:17:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-02T21:17:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "挺好的，他做饭比我好吃。",
+      "sent_at": "2025-11-02T21:17:00-05:00",
+      "received_at": "2025-11-02T21:17:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-25",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-11-09T20:10:00-05:00",
+      "updated_at": "2025-11-09T20:10:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-09T20:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "吃饭了吗？最近天冷了，多穿点。",
+      "sent_at": "2025-11-09T20:10:00-05:00",
+      "received_at": "2025-11-09T20:10:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-26",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-11-09T21:14:00-05:00",
+      "updated_at": "2025-11-09T21:14:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-09T21:14:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "吃了，自己做的番茄炒蛋。放心。",
+      "sent_at": "2025-11-09T21:14:00-05:00",
+      "received_at": "2025-11-09T21:14:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-27",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-11-16T20:49:00-05:00",
+      "updated_at": "2025-11-16T20:49:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-16T20:49:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "这周忙不忙？别熬夜。",
+      "sent_at": "2025-11-16T20:49:00-05:00",
+      "received_at": "2025-11-16T20:49:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-28",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-11-16T21:22:00-05:00",
+      "updated_at": "2025-11-16T21:22:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-16T21:22:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "有点忙，周五交作业，交完就好了。",
+      "sent_at": "2025-11-16T21:22:00-05:00",
+      "received_at": "2025-11-16T21:22:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-29",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-11-23T20:28:00-05:00",
+      "updated_at": "2025-11-23T20:28:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-23T20:28:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "你爸今天去钓鱼了，钓了两条鲫鱼。",
+      "sent_at": "2025-11-23T20:28:00-05:00",
+      "received_at": "2025-11-23T20:28:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-30",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-11-23T21:17:00-05:00",
+      "updated_at": "2025-11-23T21:17:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-23T21:17:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "哈哈，让他少晒太阳。",
+      "sent_at": "2025-11-23T21:17:00-05:00",
+      "received_at": "2025-11-23T21:17:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-31",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-11-30T20:36:00-05:00",
+      "updated_at": "2025-11-30T20:36:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-30T20:36:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "奶奶问你什么时候回来，她天天念叨你。",
+      "sent_at": "2025-11-30T20:36:00-05:00",
+      "received_at": "2025-11-30T20:36:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-32",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-11-30T21:37:00-05:00",
+      "updated_at": "2025-11-30T21:37:00-05:00",
+      "history": [
+        {
+          "at": "2025-11-30T21:37:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "跟奶奶说我放假就回，让她保重身体。",
+      "sent_at": "2025-11-30T21:37:00-05:00",
+      "received_at": "2025-11-30T21:37:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-33",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-12-07T20:29:00-05:00",
+      "updated_at": "2025-12-07T20:29:00-05:00",
+      "history": [
+        {
+          "at": "2025-12-07T20:29:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "钱够不够用？不够跟妈说。",
+      "sent_at": "2025-12-07T20:29:00-05:00",
+      "received_at": "2025-12-07T20:29:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-34",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-12-07T21:22:00-05:00",
+      "updated_at": "2025-12-07T21:22:00-05:00",
+      "history": [
+        {
+          "at": "2025-12-07T21:22:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "够的，助教有工资，别担心。",
+      "sent_at": "2025-12-07T21:22:00-05:00",
+      "received_at": "2025-12-07T21:22:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-147",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-12-08T17:24:00-05:00",
+      "updated_at": "2025-12-08T17:24:00-05:00",
+      "history": [
+        {
+          "at": "2025-12-08T17:24:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "leasing office says the heater guy comes tomorrow 10-12",
+      "sent_at": "2025-12-08T17:24:00-05:00",
+      "received_at": "2025-12-08T17:24:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-148",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-12-08T17:58:00-05:00",
+      "updated_at": "2025-12-08T17:58:00-05:00",
+      "history": [
+        {
+          "at": "2025-12-08T17:58:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "ok thanks",
+      "sent_at": "2025-12-08T17:58:00-05:00",
+      "received_at": "2025-12-08T17:58:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-35",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-12-14T20:35:00-05:00",
+      "updated_at": "2025-12-14T20:35:00-05:00",
+      "history": [
+        {
+          "at": "2025-12-14T20:35:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "杭州这几天下雨，西湖边上人少了。",
+      "sent_at": "2025-12-14T20:35:00-05:00",
+      "received_at": "2025-12-14T20:35:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-36",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-12-14T21:16:00-05:00",
+      "updated_at": "2025-12-14T21:16:00-05:00",
+      "history": [
+        {
+          "at": "2025-12-14T21:16:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "好想吃知味观的小笼包。",
+      "sent_at": "2025-12-14T21:16:00-05:00",
+      "received_at": "2025-12-14T21:16:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-149",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-12-21T17:35:00-05:00",
+      "updated_at": "2025-12-21T17:35:00-05:00",
+      "history": [
+        {
+          "at": "2025-12-21T17:35:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "did you pay internet this month?",
+      "sent_at": "2025-12-21T17:35:00-05:00",
+      "received_at": "2025-12-21T17:35:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-150",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-12-21T17:54:00-05:00",
+      "updated_at": "2025-12-21T17:54:00-05:00",
+      "history": [
+        {
+          "at": "2025-12-21T17:54:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "ok thanks",
+      "sent_at": "2025-12-21T17:54:00-05:00",
+      "received_at": "2025-12-21T17:54:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-37",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-12-21T20:26:00-05:00",
+      "updated_at": "2025-12-21T20:26:00-05:00",
+      "history": [
+        {
+          "at": "2025-12-21T20:26:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "你那边是不是要变天了？记得买件厚外套。",
+      "sent_at": "2025-12-21T20:26:00-05:00",
+      "received_at": "2025-12-21T20:26:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-38",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-12-21T21:31:00-05:00",
+      "updated_at": "2025-12-21T21:31:00-05:00",
+      "history": [
+        {
+          "at": "2025-12-21T21:31:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "买了，上周在网上买的，挺暖和。",
+      "sent_at": "2025-12-21T21:31:00-05:00",
+      "received_at": "2025-12-21T21:31:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-39",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-12-28T20:46:00-05:00",
+      "updated_at": "2025-12-28T20:46:00-05:00",
+      "history": [
+        {
+          "at": "2025-12-28T20:46:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "你表姐下个月结婚，到时候视频给你看。",
+      "sent_at": "2025-12-28T20:46:00-05:00",
+      "received_at": "2025-12-28T20:46:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-40",
+      "account_id": "messages-mingyu",
+      "created_at": "2025-12-28T21:25:00-05:00",
+      "updated_at": "2025-12-28T21:25:00-05:00",
+      "history": [
+        {
+          "at": "2025-12-28T21:25:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "好啊，替我恭喜她。",
+      "sent_at": "2025-12-28T21:25:00-05:00",
+      "received_at": "2025-12-28T21:25:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-41",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-01-04T20:46:00-05:00",
+      "updated_at": "2026-01-04T20:46:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-04T20:46:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "最近睡得好吗？视频的时候看你黑眼圈好重。",
+      "sent_at": "2026-01-04T20:46:00-05:00",
+      "received_at": "2026-01-04T20:46:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-42",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-01-04T21:23:00-05:00",
+      "updated_at": "2026-01-04T21:23:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-04T21:23:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "期中考完了，这周补觉。",
+      "sent_at": "2026-01-04T21:23:00-05:00",
+      "received_at": "2026-01-04T21:23:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-151",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-01-10T17:49:00-05:00",
+      "updated_at": "2026-01-10T17:49:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-10T17:49:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "package for you at the front desk",
+      "sent_at": "2026-01-10T17:49:00-05:00",
+      "received_at": "2026-01-10T17:49:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-152",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-01-10T17:56:00-05:00",
+      "updated_at": "2026-01-10T17:56:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-10T17:56:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "done",
+      "sent_at": "2026-01-10T17:56:00-05:00",
+      "received_at": "2026-01-10T17:56:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-43",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-01-11T20:38:00-05:00",
+      "updated_at": "2026-01-11T20:38:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-11T20:38:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "我学会用那个app点外卖了，你爸说我比他厉害。",
+      "sent_at": "2026-01-11T20:38:00-05:00",
+      "received_at": "2026-01-11T20:38:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-44",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-01-11T21:30:00-05:00",
+      "updated_at": "2026-01-11T21:30:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-11T21:30:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "妈你太厉害了哈哈。",
+      "sent_at": "2026-01-11T21:30:00-05:00",
+      "received_at": "2026-01-11T21:30:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-153",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-01-17T17:37:00-05:00",
+      "updated_at": "2026-01-17T17:37:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-17T17:37:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "gym at 7?",
+      "sent_at": "2026-01-17T17:37:00-05:00",
+      "received_at": "2026-01-17T17:37:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-154",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-01-17T17:57:00-05:00",
+      "updated_at": "2026-01-17T17:57:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-17T17:57:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "sure",
+      "sent_at": "2026-01-17T17:57:00-05:00",
+      "received_at": "2026-01-17T17:57:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-45",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-01-18T20:29:00-05:00",
+      "updated_at": "2026-01-18T20:29:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-18T20:29:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "今天包了荠菜馄饨，可惜你吃不到。",
+      "sent_at": "2026-01-18T20:29:00-05:00",
+      "received_at": "2026-01-18T20:29:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-46",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-01-18T21:40:00-05:00",
+      "updated_at": "2026-01-18T21:40:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-18T21:40:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "回去第一顿就要吃这个。",
+      "sent_at": "2026-01-18T21:40:00-05:00",
+      "received_at": "2026-01-18T21:40:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-155",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-01-19T17:28:00-05:00",
+      "updated_at": "2026-01-19T17:28:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-19T17:28:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "made too much hotpot, come eat",
+      "sent_at": "2026-01-19T17:28:00-05:00",
+      "received_at": "2026-01-19T17:28:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-156",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-01-19T17:52:00-05:00",
+      "updated_at": "2026-01-19T17:52:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-19T17:52:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "好",
+      "sent_at": "2026-01-19T17:52:00-05:00",
+      "received_at": "2026-01-19T17:52:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-157",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-01-24T17:15:00-05:00",
+      "updated_at": "2026-01-24T17:15:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-24T17:15:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "package for you at the front desk",
+      "sent_at": "2026-01-24T17:15:00-05:00",
+      "received_at": "2026-01-24T17:15:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-158",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-01-24T17:52:00-05:00",
+      "updated_at": "2026-01-24T17:52:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-24T17:52:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "on it",
+      "sent_at": "2026-01-24T17:52:00-05:00",
+      "received_at": "2026-01-24T17:52:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-47",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-01-25T20:44:00-05:00",
+      "updated_at": "2026-01-25T20:44:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-25T20:44:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "你室友人怎么样？相处得好吗？",
+      "sent_at": "2026-01-25T20:44:00-05:00",
+      "received_at": "2026-01-25T20:44:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-48",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-01-25T21:22:00-05:00",
+      "updated_at": "2026-01-25T21:22:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-25T21:22:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "挺好的，他做饭比我好吃。",
+      "sent_at": "2026-01-25T21:22:00-05:00",
+      "received_at": "2026-01-25T21:22:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-159",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-01-30T17:20:00-05:00",
+      "updated_at": "2026-01-30T17:20:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-30T17:20:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "did you pay internet this month?",
+      "sent_at": "2026-01-30T17:20:00-05:00",
+      "received_at": "2026-01-30T17:20:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-160",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-01-30T17:54:00-05:00",
+      "updated_at": "2026-01-30T17:54:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-30T17:54:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "ok thanks",
+      "sent_at": "2026-01-30T17:54:00-05:00",
+      "received_at": "2026-01-30T17:54:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-49",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-02-01T20:23:00-05:00",
+      "updated_at": "2026-02-01T20:23:00-05:00",
+      "history": [
+        {
+          "at": "2026-02-01T20:23:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "吃饭了吗？最近天冷了，多穿点。",
+      "sent_at": "2026-02-01T20:23:00-05:00",
+      "received_at": "2026-02-01T20:23:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-50",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-02-01T21:22:00-05:00",
+      "updated_at": "2026-02-01T21:22:00-05:00",
+      "history": [
+        {
+          "at": "2026-02-01T21:22:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "吃了，自己做的番茄炒蛋。放心。",
+      "sent_at": "2026-02-01T21:22:00-05:00",
+      "received_at": "2026-02-01T21:22:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-161",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-02-05T17:32:00-05:00",
+      "updated_at": "2026-02-05T17:32:00-05:00",
+      "history": [
+        {
+          "at": "2026-02-05T17:32:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "package for you at the front desk",
+      "sent_at": "2026-02-05T17:32:00-05:00",
+      "received_at": "2026-02-05T17:32:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-162",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-02-05T17:53:00-05:00",
+      "updated_at": "2026-02-05T17:53:00-05:00",
+      "history": [
+        {
+          "at": "2026-02-05T17:53:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "on it",
+      "sent_at": "2026-02-05T17:53:00-05:00",
+      "received_at": "2026-02-05T17:53:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-51",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-02-08T20:33:00-05:00",
+      "updated_at": "2026-02-08T20:33:00-05:00",
+      "history": [
+        {
+          "at": "2026-02-08T20:33:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "这周忙不忙？别熬夜。",
+      "sent_at": "2026-02-08T20:33:00-05:00",
+      "received_at": "2026-02-08T20:33:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-52",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-02-08T21:47:00-05:00",
+      "updated_at": "2026-02-08T21:47:00-05:00",
+      "history": [
+        {
+          "at": "2026-02-08T21:47:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "有点忙，周五交作业，交完就好了。",
+      "sent_at": "2026-02-08T21:47:00-05:00",
+      "received_at": "2026-02-08T21:47:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-53",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-02-15T20:46:00-05:00",
+      "updated_at": "2026-02-15T20:46:00-05:00",
+      "history": [
+        {
+          "at": "2026-02-15T20:46:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "你爸今天去钓鱼了，钓了两条鲫鱼。",
+      "sent_at": "2026-02-15T20:46:00-05:00",
+      "received_at": "2026-02-15T20:46:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-54",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-02-15T21:39:00-05:00",
+      "updated_at": "2026-02-15T21:39:00-05:00",
+      "history": [
+        {
+          "at": "2026-02-15T21:39:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "哈哈，让他少晒太阳。",
+      "sent_at": "2026-02-15T21:39:00-05:00",
+      "received_at": "2026-02-15T21:39:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-163",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-02-18T17:20:00-05:00",
+      "updated_at": "2026-02-18T17:20:00-05:00",
+      "history": [
+        {
+          "at": "2026-02-18T17:20:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "did you pay internet this month?",
+      "sent_at": "2026-02-18T17:20:00-05:00",
+      "received_at": "2026-02-18T17:20:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-164",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-02-18T17:53:00-05:00",
+      "updated_at": "2026-02-18T17:53:00-05:00",
+      "history": [
+        {
+          "at": "2026-02-18T17:53:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "sure",
+      "sent_at": "2026-02-18T17:53:00-05:00",
+      "received_at": "2026-02-18T17:53:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-165",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-02-28T17:19:00-05:00",
+      "updated_at": "2026-02-28T17:19:00-05:00",
+      "history": [
+        {
+          "at": "2026-02-28T17:19:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "grabbing groceries, need anything?",
+      "sent_at": "2026-02-28T17:19:00-05:00",
+      "received_at": "2026-02-28T17:19:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-166",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-02-28T17:53:00-05:00",
+      "updated_at": "2026-02-28T17:53:00-05:00",
+      "history": [
+        {
+          "at": "2026-02-28T17:53:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "yes pls",
+      "sent_at": "2026-02-28T17:53:00-05:00",
+      "received_at": "2026-02-28T17:53:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-167",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-03-01T17:28:00-05:00",
+      "updated_at": "2026-03-01T17:28:00-05:00",
+      "history": [
+        {
+          "at": "2026-03-01T17:28:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "can you move your bike out of the hallway lol",
+      "sent_at": "2026-03-01T17:28:00-05:00",
+      "received_at": "2026-03-01T17:28:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-168",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-03-01T17:51:00-05:00",
+      "updated_at": "2026-03-01T17:51:00-05:00",
+      "history": [
+        {
+          "at": "2026-03-01T17:51:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "sure",
+      "sent_at": "2026-03-01T17:51:00-05:00",
+      "received_at": "2026-03-01T17:51:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-169",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-03-13T17:23:00-04:00",
+      "updated_at": "2026-03-13T17:23:00-04:00",
+      "history": [
+        {
+          "at": "2026-03-13T17:23:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "package for you at the front desk",
+      "sent_at": "2026-03-13T17:23:00-04:00",
+      "received_at": "2026-03-13T17:23:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-170",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-03-13T17:56:00-04:00",
+      "updated_at": "2026-03-13T17:56:00-04:00",
+      "history": [
+        {
+          "at": "2026-03-13T17:56:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "好",
+      "sent_at": "2026-03-13T17:56:00-04:00",
+      "received_at": "2026-03-13T17:56:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-55",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-03-15T20:12:00-04:00",
+      "updated_at": "2026-03-15T20:12:00-04:00",
+      "history": [
+        {
+          "at": "2026-03-15T20:12:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "奶奶问你什么时候回来，她天天念叨你。",
+      "sent_at": "2026-03-15T20:12:00-04:00",
+      "received_at": "2026-03-15T20:12:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-56",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-03-15T21:14:00-04:00",
+      "updated_at": "2026-03-15T21:14:00-04:00",
+      "history": [
+        {
+          "at": "2026-03-15T21:14:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "跟奶奶说我放假就回，让她保重身体。",
+      "sent_at": "2026-03-15T21:14:00-04:00",
+      "received_at": "2026-03-15T21:14:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-57",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-03-22T20:27:00-04:00",
+      "updated_at": "2026-03-22T20:27:00-04:00",
+      "history": [
+        {
+          "at": "2026-03-22T20:27:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "钱够不够用？不够跟妈说。",
+      "sent_at": "2026-03-22T20:27:00-04:00",
+      "received_at": "2026-03-22T20:27:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-58",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-03-22T21:21:00-04:00",
+      "updated_at": "2026-03-22T21:21:00-04:00",
+      "history": [
+        {
+          "at": "2026-03-22T21:21:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "够的，助教有工资，别担心。",
+      "sent_at": "2026-03-22T21:21:00-04:00",
+      "received_at": "2026-03-22T21:21:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-59",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-03-29T20:44:00-04:00",
+      "updated_at": "2026-03-29T20:44:00-04:00",
+      "history": [
+        {
+          "at": "2026-03-29T20:44:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "杭州这几天下雨，西湖边上人少了。",
+      "sent_at": "2026-03-29T20:44:00-04:00",
+      "received_at": "2026-03-29T20:44:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-60",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-03-29T21:41:00-04:00",
+      "updated_at": "2026-03-29T21:41:00-04:00",
+      "history": [
+        {
+          "at": "2026-03-29T21:41:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "好想吃知味观的小笼包。",
+      "sent_at": "2026-03-29T21:41:00-04:00",
+      "received_at": "2026-03-29T21:41:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-171",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-04-01T17:25:00-04:00",
+      "updated_at": "2026-04-01T17:25:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-01T17:25:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "can you move your bike out of the hallway lol",
+      "sent_at": "2026-04-01T17:25:00-04:00",
+      "received_at": "2026-04-01T17:25:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-172",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-04-01T17:53:00-04:00",
+      "updated_at": "2026-04-01T17:53:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-01T17:53:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "yes pls",
+      "sent_at": "2026-04-01T17:53:00-04:00",
+      "received_at": "2026-04-01T17:53:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-61",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-04-05T20:40:00-04:00",
+      "updated_at": "2026-04-05T20:40:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-05T20:40:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "你那边是不是要变天了？记得买件厚外套。",
+      "sent_at": "2026-04-05T20:40:00-04:00",
+      "received_at": "2026-04-05T20:40:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-62",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-04-05T21:19:00-04:00",
+      "updated_at": "2026-04-05T21:19:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-05T21:19:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "买了，上周在网上买的，挺暖和。",
+      "sent_at": "2026-04-05T21:19:00-04:00",
+      "received_at": "2026-04-05T21:19:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-173",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-04-06T17:36:00-04:00",
+      "updated_at": "2026-04-06T17:36:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-06T17:36:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "can you move your bike out of the hallway lol",
+      "sent_at": "2026-04-06T17:36:00-04:00",
+      "received_at": "2026-04-06T17:36:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-174",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-04-06T17:52:00-04:00",
+      "updated_at": "2026-04-06T17:52:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-06T17:52:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "yes pls",
+      "sent_at": "2026-04-06T17:52:00-04:00",
+      "received_at": "2026-04-06T17:52:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-175",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-04-07T17:17:00-04:00",
+      "updated_at": "2026-04-07T17:17:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-07T17:17:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "package for you at the front desk",
+      "sent_at": "2026-04-07T17:17:00-04:00",
+      "received_at": "2026-04-07T17:17:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-176",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-04-07T17:56:00-04:00",
+      "updated_at": "2026-04-07T17:56:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-07T17:56:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "ok thanks",
+      "sent_at": "2026-04-07T17:56:00-04:00",
+      "received_at": "2026-04-07T17:56:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-177",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-04-12T17:25:00-04:00",
+      "updated_at": "2026-04-12T17:25:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-12T17:25:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "made too much hotpot, come eat",
+      "sent_at": "2026-04-12T17:25:00-04:00",
+      "received_at": "2026-04-12T17:25:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-178",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-04-12T17:53:00-04:00",
+      "updated_at": "2026-04-12T17:53:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-12T17:53:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "sure",
+      "sent_at": "2026-04-12T17:53:00-04:00",
+      "received_at": "2026-04-12T17:53:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-63",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-04-12T20:30:00-04:00",
+      "updated_at": "2026-04-12T20:30:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-12T20:30:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "你表姐下个月结婚，到时候视频给你看。",
+      "sent_at": "2026-04-12T20:30:00-04:00",
+      "received_at": "2026-04-12T20:30:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-64",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-04-12T21:28:00-04:00",
+      "updated_at": "2026-04-12T21:28:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-12T21:28:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "好啊，替我恭喜她。",
+      "sent_at": "2026-04-12T21:28:00-04:00",
+      "received_at": "2026-04-12T21:28:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-65",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-04-19T20:32:00-04:00",
+      "updated_at": "2026-04-19T20:32:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-19T20:32:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "最近睡得好吗？视频的时候看你黑眼圈好重。",
+      "sent_at": "2026-04-19T20:32:00-04:00",
+      "received_at": "2026-04-19T20:32:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-66",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-04-19T21:43:00-04:00",
+      "updated_at": "2026-04-19T21:43:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-19T21:43:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "期中考完了，这周补觉。",
+      "sent_at": "2026-04-19T21:43:00-04:00",
+      "received_at": "2026-04-19T21:43:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-67",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-04-26T20:11:00-04:00",
+      "updated_at": "2026-04-26T20:11:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-26T20:11:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "我学会用那个app点外卖了，你爸说我比他厉害。",
+      "sent_at": "2026-04-26T20:11:00-04:00",
+      "received_at": "2026-04-26T20:11:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-68",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-04-26T21:45:00-04:00",
+      "updated_at": "2026-04-26T21:45:00-04:00",
+      "history": [
+        {
+          "at": "2026-04-26T21:45:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "妈你太厉害了哈哈。",
+      "sent_at": "2026-04-26T21:45:00-04:00",
+      "received_at": "2026-04-26T21:45:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-179",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-05-01T17:43:00-04:00",
+      "updated_at": "2026-05-01T17:43:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-01T17:43:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "did you pay internet this month?",
+      "sent_at": "2026-05-01T17:43:00-04:00",
+      "received_at": "2026-05-01T17:43:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-180",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-05-01T17:53:00-04:00",
+      "updated_at": "2026-05-01T17:53:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-01T17:53:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "好",
+      "sent_at": "2026-05-01T17:53:00-04:00",
+      "received_at": "2026-05-01T17:53:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-181",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-05-03T17:33:00-04:00",
+      "updated_at": "2026-05-03T17:33:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-03T17:33:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "made too much hotpot, come eat",
+      "sent_at": "2026-05-03T17:33:00-04:00",
+      "received_at": "2026-05-03T17:33:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-182",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-05-03T17:52:00-04:00",
+      "updated_at": "2026-05-03T17:52:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-03T17:52:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "yes pls",
+      "sent_at": "2026-05-03T17:52:00-04:00",
+      "received_at": "2026-05-03T17:52:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-69",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-05-10T20:15:00-04:00",
+      "updated_at": "2026-05-10T20:15:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-10T20:15:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "今天包了荠菜馄饨，可惜你吃不到。",
+      "sent_at": "2026-05-10T20:15:00-04:00",
+      "received_at": "2026-05-10T20:15:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-70",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-05-10T21:36:00-04:00",
+      "updated_at": "2026-05-10T21:36:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-10T21:36:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "回去第一顿就要吃这个。",
+      "sent_at": "2026-05-10T21:36:00-04:00",
+      "received_at": "2026-05-10T21:36:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-183",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-05-14T17:23:00-04:00",
+      "updated_at": "2026-05-14T17:23:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-14T17:23:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "can you move your bike out of the hallway lol",
+      "sent_at": "2026-05-14T17:23:00-04:00",
+      "received_at": "2026-05-14T17:23:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-184",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-05-14T17:53:00-04:00",
+      "updated_at": "2026-05-14T17:53:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-14T17:53:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "好",
+      "sent_at": "2026-05-14T17:53:00-04:00",
+      "received_at": "2026-05-14T17:53:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-185",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-05-17T17:17:00-04:00",
+      "updated_at": "2026-05-17T17:17:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-17T17:17:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "can you move your bike out of the hallway lol",
+      "sent_at": "2026-05-17T17:17:00-04:00",
+      "received_at": "2026-05-17T17:17:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-186",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-05-17T17:56:00-04:00",
+      "updated_at": "2026-05-17T17:56:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-17T17:56:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "sure",
+      "sent_at": "2026-05-17T17:56:00-04:00",
+      "received_at": "2026-05-17T17:56:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-71",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-05-17T20:19:00-04:00",
+      "updated_at": "2026-05-17T20:19:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-17T20:19:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "你室友人怎么样？相处得好吗？",
+      "sent_at": "2026-05-17T20:19:00-04:00",
+      "received_at": "2026-05-17T20:19:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-72",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-05-17T21:31:00-04:00",
+      "updated_at": "2026-05-17T21:31:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-17T21:31:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "挺好的，他做饭比我好吃。",
+      "sent_at": "2026-05-17T21:31:00-04:00",
+      "received_at": "2026-05-17T21:31:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-73",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-05-24T20:18:00-04:00",
+      "updated_at": "2026-05-24T20:18:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-24T20:18:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "吃饭了吗？最近天冷了，多穿点。",
+      "sent_at": "2026-05-24T20:18:00-04:00",
+      "received_at": "2026-05-24T20:18:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-74",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-05-24T21:18:00-04:00",
+      "updated_at": "2026-05-24T21:18:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-24T21:18:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "吃了，自己做的番茄炒蛋。放心。",
+      "sent_at": "2026-05-24T21:18:00-04:00",
+      "received_at": "2026-05-24T21:18:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-75",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-05-31T20:37:00-04:00",
+      "updated_at": "2026-05-31T20:37:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-31T20:37:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "这周忙不忙？别熬夜。",
+      "sent_at": "2026-05-31T20:37:00-04:00",
+      "received_at": "2026-05-31T20:37:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-76",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-05-31T21:20:00-04:00",
+      "updated_at": "2026-05-31T21:20:00-04:00",
+      "history": [
+        {
+          "at": "2026-05-31T21:20:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "有点忙，周五交作业，交完就好了。",
+      "sent_at": "2026-05-31T21:20:00-04:00",
+      "received_at": "2026-05-31T21:20:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-77",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-06-07T20:13:00-04:00",
+      "updated_at": "2026-06-07T20:13:00-04:00",
+      "history": [
+        {
+          "at": "2026-06-07T20:13:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "你爸今天去钓鱼了，钓了两条鲫鱼。",
+      "sent_at": "2026-06-07T20:13:00-04:00",
+      "received_at": "2026-06-07T20:13:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-78",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-06-07T21:29:00-04:00",
+      "updated_at": "2026-06-07T21:29:00-04:00",
+      "history": [
+        {
+          "at": "2026-06-07T21:29:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "哈哈，让他少晒太阳。",
+      "sent_at": "2026-06-07T21:29:00-04:00",
+      "received_at": "2026-06-07T21:29:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-187",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-06-13T17:14:00-04:00",
+      "updated_at": "2026-06-13T17:14:00-04:00",
+      "history": [
+        {
+          "at": "2026-06-13T17:14:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "leasing office says the heater guy comes tomorrow 10-12",
+      "sent_at": "2026-06-13T17:14:00-04:00",
+      "received_at": "2026-06-13T17:14:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-188",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-06-13T17:58:00-04:00",
+      "updated_at": "2026-06-13T17:58:00-04:00",
+      "history": [
+        {
+          "at": "2026-06-13T17:58:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "好",
+      "sent_at": "2026-06-13T17:58:00-04:00",
+      "received_at": "2026-06-13T17:58:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-79",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-06-14T20:13:00-04:00",
+      "updated_at": "2026-06-14T20:13:00-04:00",
+      "history": [
+        {
+          "at": "2026-06-14T20:13:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "奶奶问你什么时候回来，她天天念叨你。",
+      "sent_at": "2026-06-14T20:13:00-04:00",
+      "received_at": "2026-06-14T20:13:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-80",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-06-14T21:49:00-04:00",
+      "updated_at": "2026-06-14T21:49:00-04:00",
+      "history": [
+        {
+          "at": "2026-06-14T21:49:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "跟奶奶说我放假就回，让她保重身体。",
+      "sent_at": "2026-06-14T21:49:00-04:00",
+      "received_at": "2026-06-14T21:49:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-129",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-06-18T20:00:00-04:00",
+      "updated_at": "2026-06-18T20:00:00-04:00",
+      "history": [
+        {
+          "at": "2026-06-18T20:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "后天就到了吧？你爸去浦东接你。",
+      "sent_at": "2026-06-18T20:00:00-04:00",
+      "received_at": "2026-06-18T20:00:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-130",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-06-18T20:20:00-04:00",
+      "updated_at": "2026-06-18T20:20:00-04:00",
+      "history": [
+        {
+          "at": "2026-06-18T20:20:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "对，21号下午到，落地给你们发消息。",
+      "sent_at": "2026-06-18T20:20:00-04:00",
+      "received_at": "2026-06-18T20:20:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-81",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-06-21T20:18:00-04:00",
+      "updated_at": "2026-06-21T20:18:00-04:00",
+      "history": [
+        {
+          "at": "2026-06-21T20:18:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "钱够不够用？不够跟妈说。",
+      "sent_at": "2026-06-21T20:18:00-04:00",
+      "received_at": "2026-06-21T20:18:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-82",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-06-21T21:41:00-04:00",
+      "updated_at": "2026-06-21T21:41:00-04:00",
+      "history": [
+        {
+          "at": "2026-06-21T21:41:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "够的，助教有工资，别担心。",
+      "sent_at": "2026-06-21T21:41:00-04:00",
+      "received_at": "2026-06-21T21:41:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-83",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-06-28T20:30:00-04:00",
+      "updated_at": "2026-06-28T20:30:00-04:00",
+      "history": [
+        {
+          "at": "2026-06-28T20:30:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "杭州这几天下雨，西湖边上人少了。",
+      "sent_at": "2026-06-28T20:30:00-04:00",
+      "received_at": "2026-06-28T20:30:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-84",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-06-28T21:48:00-04:00",
+      "updated_at": "2026-06-28T21:48:00-04:00",
+      "history": [
+        {
+          "at": "2026-06-28T21:48:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "好想吃知味观的小笼包。",
+      "sent_at": "2026-06-28T21:48:00-04:00",
+      "received_at": "2026-06-28T21:48:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-189",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-07-02T17:49:00-04:00",
+      "updated_at": "2026-07-02T17:49:00-04:00",
+      "history": [
+        {
+          "at": "2026-07-02T17:49:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "package for you at the front desk",
+      "sent_at": "2026-07-02T17:49:00-04:00",
+      "received_at": "2026-07-02T17:49:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-190",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-07-02T17:56:00-04:00",
+      "updated_at": "2026-07-02T17:56:00-04:00",
+      "history": [
+        {
+          "at": "2026-07-02T17:56:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "yes pls",
+      "sent_at": "2026-07-02T17:56:00-04:00",
+      "received_at": "2026-07-02T17:56:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-191",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-07-05T17:20:00-04:00",
+      "updated_at": "2026-07-05T17:20:00-04:00",
+      "history": [
+        {
+          "at": "2026-07-05T17:20:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "gym at 7?",
+      "sent_at": "2026-07-05T17:20:00-04:00",
+      "received_at": "2026-07-05T17:20:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-192",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-07-05T17:51:00-04:00",
+      "updated_at": "2026-07-05T17:51:00-04:00",
+      "history": [
+        {
+          "at": "2026-07-05T17:51:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "done",
+      "sent_at": "2026-07-05T17:51:00-04:00",
+      "received_at": "2026-07-05T17:51:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-85",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-07-05T20:20:00-04:00",
+      "updated_at": "2026-07-05T20:20:00-04:00",
+      "history": [
+        {
+          "at": "2026-07-05T20:20:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "你那边是不是要变天了？记得买件厚外套。",
+      "sent_at": "2026-07-05T20:20:00-04:00",
+      "received_at": "2026-07-05T20:20:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-86",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-07-05T21:15:00-04:00",
+      "updated_at": "2026-07-05T21:15:00-04:00",
+      "history": [
+        {
+          "at": "2026-07-05T21:15:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "买了，上周在网上买的，挺暖和。",
+      "sent_at": "2026-07-05T21:15:00-04:00",
+      "received_at": "2026-07-05T21:15:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-87",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-07-12T20:20:00-04:00",
+      "updated_at": "2026-07-12T20:20:00-04:00",
+      "history": [
+        {
+          "at": "2026-07-12T20:20:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "你表姐下个月结婚，到时候视频给你看。",
+      "sent_at": "2026-07-12T20:20:00-04:00",
+      "received_at": "2026-07-12T20:20:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-88",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-07-12T21:10:00-04:00",
+      "updated_at": "2026-07-12T21:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-07-12T21:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "好啊，替我恭喜她。",
+      "sent_at": "2026-07-12T21:10:00-04:00",
+      "received_at": "2026-07-12T21:10:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-193",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-07-16T17:24:00-04:00",
+      "updated_at": "2026-07-16T17:24:00-04:00",
+      "history": [
+        {
+          "at": "2026-07-16T17:24:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "package for you at the front desk",
+      "sent_at": "2026-07-16T17:24:00-04:00",
+      "received_at": "2026-07-16T17:24:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-194",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-07-16T17:54:00-04:00",
+      "updated_at": "2026-07-16T17:54:00-04:00",
+      "history": [
+        {
+          "at": "2026-07-16T17:54:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "done",
+      "sent_at": "2026-07-16T17:54:00-04:00",
+      "received_at": "2026-07-16T17:54:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-89",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-07-19T20:18:00-04:00",
+      "updated_at": "2026-07-19T20:18:00-04:00",
+      "history": [
+        {
+          "at": "2026-07-19T20:18:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "最近睡得好吗？视频的时候看你黑眼圈好重。",
+      "sent_at": "2026-07-19T20:18:00-04:00",
+      "received_at": "2026-07-19T20:18:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-90",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-07-19T21:36:00-04:00",
+      "updated_at": "2026-07-19T21:36:00-04:00",
+      "history": [
+        {
+          "at": "2026-07-19T21:36:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "期中考完了，这周补觉。",
+      "sent_at": "2026-07-19T21:36:00-04:00",
+      "received_at": "2026-07-19T21:36:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-91",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-07-26T20:22:00-04:00",
+      "updated_at": "2026-07-26T20:22:00-04:00",
+      "history": [
+        {
+          "at": "2026-07-26T20:22:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "我学会用那个app点外卖了，你爸说我比他厉害。",
+      "sent_at": "2026-07-26T20:22:00-04:00",
+      "received_at": "2026-07-26T20:22:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-92",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-07-26T21:21:00-04:00",
+      "updated_at": "2026-07-26T21:21:00-04:00",
+      "history": [
+        {
+          "at": "2026-07-26T21:21:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "妈你太厉害了哈哈。",
+      "sent_at": "2026-07-26T21:21:00-04:00",
+      "received_at": "2026-07-26T21:21:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-195",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-07-29T17:15:00-04:00",
+      "updated_at": "2026-07-29T17:15:00-04:00",
+      "history": [
+        {
+          "at": "2026-07-29T17:15:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "grabbing groceries, need anything?",
+      "sent_at": "2026-07-29T17:15:00-04:00",
+      "received_at": "2026-07-29T17:15:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-196",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-07-29T17:58:00-04:00",
+      "updated_at": "2026-07-29T17:58:00-04:00",
+      "history": [
+        {
+          "at": "2026-07-29T17:58:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "sure",
+      "sent_at": "2026-07-29T17:58:00-04:00",
+      "received_at": "2026-07-29T17:58:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-93",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-08-02T20:12:00-04:00",
+      "updated_at": "2026-08-02T20:12:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-02T20:12:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "今天包了荠菜馄饨，可惜你吃不到。",
+      "sent_at": "2026-08-02T20:12:00-04:00",
+      "received_at": "2026-08-02T20:12:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-94",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-08-02T21:18:00-04:00",
+      "updated_at": "2026-08-02T21:18:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-02T21:18:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "回去第一顿就要吃这个。",
+      "sent_at": "2026-08-02T21:18:00-04:00",
+      "received_at": "2026-08-02T21:18:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-197",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-08-09T17:32:00-04:00",
+      "updated_at": "2026-08-09T17:32:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-09T17:32:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "package for you at the front desk",
+      "sent_at": "2026-08-09T17:32:00-04:00",
+      "received_at": "2026-08-09T17:32:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-198",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-08-09T17:57:00-04:00",
+      "updated_at": "2026-08-09T17:57:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-09T17:57:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "sure",
+      "sent_at": "2026-08-09T17:57:00-04:00",
+      "received_at": "2026-08-09T17:57:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-95",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-08-09T20:20:00-04:00",
+      "updated_at": "2026-08-09T20:20:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-09T20:20:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "你室友人怎么样？相处得好吗？",
+      "sent_at": "2026-08-09T20:20:00-04:00",
+      "received_at": "2026-08-09T20:20:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-96",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-08-09T21:25:00-04:00",
+      "updated_at": "2026-08-09T21:25:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-09T21:25:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "挺好的，他做饭比我好吃。",
+      "sent_at": "2026-08-09T21:25:00-04:00",
+      "received_at": "2026-08-09T21:25:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-199",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-08-15T17:10:00-04:00",
+      "updated_at": "2026-08-15T17:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-15T17:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "leasing office says the heater guy comes tomorrow 10-12",
+      "sent_at": "2026-08-15T17:10:00-04:00",
+      "received_at": "2026-08-15T17:10:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-200",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-08-15T17:52:00-04:00",
+      "updated_at": "2026-08-15T17:52:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-15T17:52:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "yes pls",
+      "sent_at": "2026-08-15T17:52:00-04:00",
+      "received_at": "2026-08-15T17:52:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-97",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-08-16T20:12:00-04:00",
+      "updated_at": "2026-08-16T20:12:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-16T20:12:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "吃饭了吗？最近天冷了，多穿点。",
+      "sent_at": "2026-08-16T20:12:00-04:00",
+      "received_at": "2026-08-16T20:12:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-98",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-08-16T21:10:00-04:00",
+      "updated_at": "2026-08-16T21:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-16T21:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "吃了，自己做的番茄炒蛋。放心。",
+      "sent_at": "2026-08-16T21:10:00-04:00",
+      "received_at": "2026-08-16T21:10:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-99",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-08-23T20:44:00-04:00",
+      "updated_at": "2026-08-23T20:44:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-23T20:44:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "这周忙不忙？别熬夜。",
+      "sent_at": "2026-08-23T20:44:00-04:00",
+      "received_at": "2026-08-23T20:44:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-100",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-08-23T21:31:00-04:00",
+      "updated_at": "2026-08-23T21:31:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-23T21:31:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "有点忙，周五交作业，交完就好了。",
+      "sent_at": "2026-08-23T21:31:00-04:00",
+      "received_at": "2026-08-23T21:31:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-101",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-08-30T20:12:00-04:00",
+      "updated_at": "2026-08-30T20:12:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-30T20:12:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "你爸今天去钓鱼了，钓了两条鲫鱼。",
+      "sent_at": "2026-08-30T20:12:00-04:00",
+      "received_at": "2026-08-30T20:12:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-102",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-08-30T21:33:00-04:00",
+      "updated_at": "2026-08-30T21:33:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-30T21:33:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "哈哈，让他少晒太阳。",
+      "sent_at": "2026-08-30T21:33:00-04:00",
+      "received_at": "2026-08-30T21:33:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-201",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-08-31T17:39:00-04:00",
+      "updated_at": "2026-08-31T17:39:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-31T17:39:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "grabbing groceries, need anything?",
+      "sent_at": "2026-08-31T17:39:00-04:00",
+      "received_at": "2026-08-31T17:39:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-202",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-08-31T17:52:00-04:00",
+      "updated_at": "2026-08-31T17:52:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-31T17:52:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "sure",
+      "sent_at": "2026-08-31T17:52:00-04:00",
+      "received_at": "2026-08-31T17:52:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-103",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-09-06T20:30:00-04:00",
+      "updated_at": "2026-09-06T20:30:00-04:00",
+      "history": [
+        {
+          "at": "2026-09-06T20:30:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "奶奶问你什么时候回来，她天天念叨你。",
+      "sent_at": "2026-09-06T20:30:00-04:00",
+      "received_at": "2026-09-06T20:30:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-104",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-09-06T21:47:00-04:00",
+      "updated_at": "2026-09-06T21:47:00-04:00",
+      "history": [
+        {
+          "at": "2026-09-06T21:47:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "跟奶奶说我放假就回，让她保重身体。",
+      "sent_at": "2026-09-06T21:47:00-04:00",
+      "received_at": "2026-09-06T21:47:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-203",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-09-07T17:35:00-04:00",
+      "updated_at": "2026-09-07T17:35:00-04:00",
+      "history": [
+        {
+          "at": "2026-09-07T17:35:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "package for you at the front desk",
+      "sent_at": "2026-09-07T17:35:00-04:00",
+      "received_at": "2026-09-07T17:35:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-204",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-09-07T17:54:00-04:00",
+      "updated_at": "2026-09-07T17:54:00-04:00",
+      "history": [
+        {
+          "at": "2026-09-07T17:54:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "on it",
+      "sent_at": "2026-09-07T17:54:00-04:00",
+      "received_at": "2026-09-07T17:54:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-105",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-09-13T20:18:00-04:00",
+      "updated_at": "2026-09-13T20:18:00-04:00",
+      "history": [
+        {
+          "at": "2026-09-13T20:18:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "钱够不够用？不够跟妈说。",
+      "sent_at": "2026-09-13T20:18:00-04:00",
+      "received_at": "2026-09-13T20:18:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-106",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-09-13T21:28:00-04:00",
+      "updated_at": "2026-09-13T21:28:00-04:00",
+      "history": [
+        {
+          "at": "2026-09-13T21:28:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "够的，助教有工资，别担心。",
+      "sent_at": "2026-09-13T21:28:00-04:00",
+      "received_at": "2026-09-13T21:28:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-107",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-09-20T20:11:00-04:00",
+      "updated_at": "2026-09-20T20:11:00-04:00",
+      "history": [
+        {
+          "at": "2026-09-20T20:11:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "杭州这几天下雨，西湖边上人少了。",
+      "sent_at": "2026-09-20T20:11:00-04:00",
+      "received_at": "2026-09-20T20:11:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-108",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-09-20T21:28:00-04:00",
+      "updated_at": "2026-09-20T21:28:00-04:00",
+      "history": [
+        {
+          "at": "2026-09-20T21:28:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "好想吃知味观的小笼包。",
+      "sent_at": "2026-09-20T21:28:00-04:00",
+      "received_at": "2026-09-20T21:28:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-135",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-09-27T07:30:00-04:00",
+      "updated_at": "2026-09-27T07:30:00-04:00",
+      "history": [
+        {
+          "at": "2026-09-27T07:30:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-dad",
+      "text": "中秋快乐！照片收到了吗？",
+      "sent_at": "2026-09-27T07:30:00-04:00",
+      "received_at": "2026-09-27T07:30:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-dad"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-136",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-09-27T08:10:00-04:00",
+      "updated_at": "2026-09-27T08:10:00-04:00",
+      "history": [
+        {
+          "at": "2026-09-27T08:10:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-mingyu",
+      "text": "收到了，月饼看着好好吃。中秋快乐！",
+      "sent_at": "2026-09-27T08:10:00-04:00",
+      "received_at": "2026-09-27T08:10:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-109",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-09-27T20:29:00-04:00",
+      "updated_at": "2026-09-27T20:29:00-04:00",
+      "history": [
+        {
+          "at": "2026-09-27T20:29:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "你那边是不是要变天了？记得买件厚外套。",
+      "sent_at": "2026-09-27T20:29:00-04:00",
+      "received_at": "2026-09-27T20:29:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-110",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-09-27T21:37:00-04:00",
+      "updated_at": "2026-09-27T21:37:00-04:00",
+      "history": [
+        {
+          "at": "2026-09-27T21:37:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "买了，上周在网上买的，挺暖和。",
+      "sent_at": "2026-09-27T21:37:00-04:00",
+      "received_at": "2026-09-27T21:37:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-111",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-10-04T20:39:00-04:00",
+      "updated_at": "2026-10-04T20:39:00-04:00",
+      "history": [
+        {
+          "at": "2026-10-04T20:39:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "你表姐下个月结婚，到时候视频给你看。",
+      "sent_at": "2026-10-04T20:39:00-04:00",
+      "received_at": "2026-10-04T20:39:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-112",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-10-04T21:40:00-04:00",
+      "updated_at": "2026-10-04T21:40:00-04:00",
+      "history": [
+        {
+          "at": "2026-10-04T21:40:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "好啊，替我恭喜她。",
+      "sent_at": "2026-10-04T21:40:00-04:00",
+      "received_at": "2026-10-04T21:40:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-131",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-10-11T20:05:00-04:00",
+      "updated_at": "2026-10-11T20:05:00-04:00",
+      "history": [
+        {
+          "at": "2026-10-11T20:05:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "寒假回来吗？",
+      "sent_at": "2026-10-11T20:05:00-04:00",
+      "received_at": "2026-10-11T20:05:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-132",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-10-11T20:40:00-04:00",
+      "updated_at": "2026-10-11T20:40:00-04:00",
+      "history": [
+        {
+          "at": "2026-10-11T20:40:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "回！等期末安排好就订票。",
+      "sent_at": "2026-10-11T20:40:00-04:00",
+      "received_at": "2026-10-11T20:40:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-205",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-10-17T17:18:00-04:00",
+      "updated_at": "2026-10-17T17:18:00-04:00",
+      "history": [
+        {
+          "at": "2026-10-17T17:18:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "leasing office says the heater guy comes tomorrow 10-12",
+      "sent_at": "2026-10-17T17:18:00-04:00",
+      "received_at": "2026-10-17T17:18:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-206",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-10-17T17:54:00-04:00",
+      "updated_at": "2026-10-17T17:54:00-04:00",
+      "history": [
+        {
+          "at": "2026-10-17T17:54:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "on it",
+      "sent_at": "2026-10-17T17:54:00-04:00",
+      "received_at": "2026-10-17T17:54:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-113",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-10-18T20:30:00-04:00",
+      "updated_at": "2026-10-18T20:30:00-04:00",
+      "history": [
+        {
+          "at": "2026-10-18T20:30:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "最近睡得好吗？视频的时候看你黑眼圈好重。",
+      "sent_at": "2026-10-18T20:30:00-04:00",
+      "received_at": "2026-10-18T20:30:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-114",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-10-18T21:35:00-04:00",
+      "updated_at": "2026-10-18T21:35:00-04:00",
+      "history": [
+        {
+          "at": "2026-10-18T21:35:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "期中考完了，这周补觉。",
+      "sent_at": "2026-10-18T21:35:00-04:00",
+      "received_at": "2026-10-18T21:35:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-115",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-10-25T20:15:00-04:00",
+      "updated_at": "2026-10-25T20:15:00-04:00",
+      "history": [
+        {
+          "at": "2026-10-25T20:15:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "我学会用那个app点外卖了，你爸说我比他厉害。",
+      "sent_at": "2026-10-25T20:15:00-04:00",
+      "received_at": "2026-10-25T20:15:00-04:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-116",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-10-25T21:24:00-04:00",
+      "updated_at": "2026-10-25T21:24:00-04:00",
+      "history": [
+        {
+          "at": "2026-10-25T21:24:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "妈你太厉害了哈哈。",
+      "sent_at": "2026-10-25T21:24:00-04:00",
+      "received_at": "2026-10-25T21:24:00-04:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-117",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-11-01T20:34:00-05:00",
+      "updated_at": "2026-11-01T20:34:00-05:00",
+      "history": [
+        {
+          "at": "2026-11-01T20:34:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "今天包了荠菜馄饨，可惜你吃不到。",
+      "sent_at": "2026-11-01T20:34:00-05:00",
+      "received_at": "2026-11-01T20:34:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-118",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-11-01T21:44:00-05:00",
+      "updated_at": "2026-11-01T21:44:00-05:00",
+      "history": [
+        {
+          "at": "2026-11-01T21:44:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "回去第一顿就要吃这个。",
+      "sent_at": "2026-11-01T21:44:00-05:00",
+      "received_at": "2026-11-01T21:44:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-137",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-11-08T06:50:00-05:00",
+      "updated_at": "2026-11-08T06:50:00-05:00",
+      "history": [
+        {
+          "at": "2026-11-08T06:50:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-dad",
+      "text": "奶奶寿宴订在楼外楼，27号晚上六点。",
+      "sent_at": "2026-11-08T06:50:00-05:00",
+      "received_at": "2026-11-08T06:50:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-dad"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-138",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-11-08T07:05:00-05:00",
+      "updated_at": "2026-11-08T07:05:00-05:00",
+      "history": [
+        {
+          "at": "2026-11-08T07:05:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-family",
+      "author_person_id": "person-mom",
+      "text": "明宇你记得早点订票。",
+      "sent_at": "2026-11-08T07:05:00-05:00",
+      "received_at": "2026-11-08T07:05:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-119",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-11-08T20:34:00-05:00",
+      "updated_at": "2026-11-08T20:34:00-05:00",
+      "history": [
+        {
+          "at": "2026-11-08T20:34:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "你室友人怎么样？相处得好吗？",
+      "sent_at": "2026-11-08T20:34:00-05:00",
+      "received_at": "2026-11-08T20:34:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-120",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-11-08T21:19:00-05:00",
+      "updated_at": "2026-11-08T21:19:00-05:00",
+      "history": [
+        {
+          "at": "2026-11-08T21:19:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "挺好的，他做饭比我好吃。",
+      "sent_at": "2026-11-08T21:19:00-05:00",
+      "received_at": "2026-11-08T21:19:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-207",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-11-13T17:45:00-05:00",
+      "updated_at": "2026-11-13T17:45:00-05:00",
+      "history": [
+        {
+          "at": "2026-11-13T17:45:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "grabbing groceries, need anything?",
+      "sent_at": "2026-11-13T17:45:00-05:00",
+      "received_at": "2026-11-13T17:45:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-208",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-11-13T17:54:00-05:00",
+      "updated_at": "2026-11-13T17:54:00-05:00",
+      "history": [
+        {
+          "at": "2026-11-13T17:54:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "on it",
+      "sent_at": "2026-11-13T17:54:00-05:00",
+      "received_at": "2026-11-13T17:54:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-121",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-11-15T20:41:00-05:00",
+      "updated_at": "2026-11-15T20:41:00-05:00",
+      "history": [
+        {
+          "at": "2026-11-15T20:41:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "吃饭了吗？最近天冷了，多穿点。",
+      "sent_at": "2026-11-15T20:41:00-05:00",
+      "received_at": "2026-11-15T20:41:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-122",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-11-15T21:27:00-05:00",
+      "updated_at": "2026-11-15T21:27:00-05:00",
+      "history": [
+        {
+          "at": "2026-11-15T21:27:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "吃了，自己做的番茄炒蛋。放心。",
+      "sent_at": "2026-11-15T21:27:00-05:00",
+      "received_at": "2026-11-15T21:27:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-211",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-11-19T15:10:00-05:00",
+      "updated_at": "2026-11-19T15:10:00-05:00",
+      "history": [
+        {
+          "at": "2026-11-19T15:10:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-tomas",
+      "author_person_id": "person-tomas",
+      "text": "Linnea wants the ramp-metering runs before break. Can you take the I-66 calibration?",
+      "sent_at": "2026-11-19T15:10:00-05:00",
+      "received_at": "2026-11-19T15:10:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-tomas"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-212",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-11-19T15:24:00-05:00",
+      "updated_at": "2026-11-19T15:24:00-05:00",
+      "history": [
+        {
+          "at": "2026-11-19T15:24:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-tomas",
+      "author_person_id": "person-mingyu",
+      "text": "Yes, I will have it by Dec 16.",
+      "sent_at": "2026-11-19T15:24:00-05:00",
+      "received_at": "2026-11-19T15:24:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-133",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-11-22T20:12:00-05:00",
+      "updated_at": "2026-11-22T20:12:00-05:00",
+      "history": [
+        {
+          "at": "2026-11-22T20:12:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mom",
+      "text": "机票订了吗？奶奶27号八十大寿，全家都在，就等你了。",
+      "sent_at": "2026-11-22T20:12:00-05:00",
+      "received_at": "2026-11-22T20:12:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-mom"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-134",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-11-22T20:55:00-05:00",
+      "updated_at": "2026-11-22T20:55:00-05:00",
+      "history": [
+        {
+          "at": "2026-11-22T20:55:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-mom",
+      "author_person_id": "person-mingyu",
+      "text": "还在比价，这周订好告诉你日期。",
+      "sent_at": "2026-11-22T20:55:00-05:00",
+      "received_at": "2026-11-22T20:55:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-209",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-11-25T19:40:00-05:00",
+      "updated_at": "2026-11-25T19:40:00-05:00",
+      "history": [
+        {
+          "at": "2026-11-25T19:40:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-jiahao",
+      "text": "u flying home this winter? i'm staying, i can water ur plants",
+      "sent_at": "2026-11-25T19:40:00-05:00",
+      "received_at": "2026-11-25T19:40:00-05:00",
+      "read_by": [
+        "person-mingyu",
+        "person-jiahao"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    },
+    {
+      "id": "msg-210",
+      "account_id": "messages-mingyu",
+      "created_at": "2026-11-25T20:01:00-05:00",
+      "updated_at": "2026-11-25T20:01:00-05:00",
+      "history": [
+        {
+          "at": "2026-11-25T20:01:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "conversation_id": "conv-jiahao",
+      "author_person_id": "person-mingyu",
+      "text": "yeah, booking this weekend. thanks man",
+      "sent_at": "2026-11-25T20:01:00-05:00",
+      "received_at": "2026-11-25T20:01:00-05:00",
+      "read_by": [
+        "person-mingyu"
+      ],
+      "retracted": false,
+      "attachments": [],
+      "edits": []
+    }
+  ]
+}

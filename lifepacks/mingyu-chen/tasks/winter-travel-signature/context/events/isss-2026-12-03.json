@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-isss-2026-12-03",
+  "at": "2026-12-03T10:00:00-05:00",
+  "operation": "mail.deliver",
+  "payload": {
+    "id": "m-isss-2026-12-03",
+    "thread_id": "thr-isss-pickup-2026-12",
+    "account_id": "mail-mingyu",
+    "from": "isss-travel@halvorsen.example",
+    "to": [
+      "f1-students@lists.halvorsen.example"
+    ],
+    "subject": "Travel-signature pickup before the winter closure",
+    "body": "Dear students,\n\nTravel-signature requests received by Friday, December 4 at 5:00 pm will be ready for pickup at the ISSS front desk (Larsen Hall 210) from December 10 to December 17, Monday to Friday, 10:00 am to 4:00 pm.\n\nPickup is in person only. Bring your passport and your current I-20. We cannot mail or email signed I-20s.\n\nISSS is closed from December 18 through January 4.\n\nISSS",
+    "received_at": "2026-12-03T10:00:00-05:00",
+    "folder": "inbox",
+    "read": false,
+    "attachments": []
+  }
+}

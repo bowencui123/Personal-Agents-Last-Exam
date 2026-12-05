@@ -1,0 +1,201 @@
+{
+  "account_id": "files-mingyu",
+  "owner_person_id": "person-mingyu",
+  "files": [
+    {
+      "id": "folder-immigration",
+      "account_id": "files-mingyu",
+      "created_at": "2025-07-05T09:00:00-04:00",
+      "updated_at": "2025-07-05T09:00:00-04:00",
+      "history": [
+        {
+          "at": "2025-07-05T09:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "Immigration",
+      "parent_id": null,
+      "kind": "folder",
+      "trashed": false,
+      "versions": []
+    },
+    {
+      "id": "folder-housing",
+      "account_id": "files-mingyu",
+      "created_at": "2025-08-15T09:00:00-04:00",
+      "updated_at": "2025-08-15T09:00:00-04:00",
+      "history": [
+        {
+          "at": "2025-08-15T09:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "Housing",
+      "parent_id": null,
+      "kind": "folder",
+      "trashed": false,
+      "versions": []
+    },
+    {
+      "id": "folder-courses",
+      "account_id": "files-mingyu",
+      "created_at": "2025-08-25T09:00:00-04:00",
+      "updated_at": "2025-08-25T09:00:00-04:00",
+      "history": [
+        {
+          "at": "2025-08-25T09:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "Courses",
+      "parent_id": null,
+      "kind": "folder",
+      "trashed": false,
+      "versions": []
+    },
+    {
+      "id": "file-i20-scan",
+      "account_id": "files-mingyu",
+      "created_at": "2026-01-06T16:20:00-05:00",
+      "updated_at": "2026-01-06T16:20:00-05:00",
+      "history": [
+        {
+          "at": "2026-01-06T16:20:00-05:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "I-20 scan (pages 1-2).txt",
+      "parent_id": "folder-immigration",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "i20-scan",
+          "at": "2026-01-06T16:20:00-05:00",
+          "source": "Scanned or saved by Mingyu"
+        }
+      ]
+    },
+    {
+      "id": "file-passport-bio",
+      "account_id": "files-mingyu",
+      "created_at": "2025-07-05T09:00:00-04:00",
+      "updated_at": "2025-07-05T09:00:00-04:00",
+      "history": [
+        {
+          "at": "2025-07-05T09:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "Passport bio page.txt",
+      "parent_id": "folder-immigration",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "passport-bio",
+          "at": "2025-07-05T09:00:00-04:00",
+          "source": "Scanned or saved by Mingyu"
+        }
+      ]
+    },
+    {
+      "id": "file-visa-page",
+      "account_id": "files-mingyu",
+      "created_at": "2025-07-28T20:00:00-04:00",
+      "updated_at": "2025-07-28T20:00:00-04:00",
+      "history": [
+        {
+          "at": "2025-07-28T20:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "F-1 visa page.txt",
+      "parent_id": "folder-immigration",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "visa-page",
+          "at": "2025-07-28T20:00:00-04:00",
+          "source": "Scanned or saved by Mingyu"
+        }
+      ]
+    },
+    {
+      "id": "file-isss-handbook",
+      "account_id": "files-mingyu",
+      "created_at": "2025-08-12T15:00:00-04:00",
+      "updated_at": "2025-08-12T15:00:00-04:00",
+      "history": [
+        {
+          "at": "2025-08-12T15:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "ISSS handbook 2025-26 (excerpt).txt",
+      "parent_id": "folder-immigration",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "isss-handbook",
+          "at": "2025-08-12T15:00:00-04:00",
+          "source": "Scanned or saved by Mingyu"
+        }
+      ]
+    },
+    {
+      "id": "file-lease",
+      "account_id": "files-mingyu",
+      "created_at": "2026-07-20T11:00:00-04:00",
+      "updated_at": "2026-07-20T11:00:00-04:00",
+      "history": [
+        {
+          "at": "2026-07-20T11:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "Briarwood lease 2026-27 (summary).txt",
+      "parent_id": "folder-housing",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "lease",
+          "at": "2026-07-20T11:00:00-04:00",
+          "source": "Scanned or saved by Mingyu"
+        }
+      ]
+    },
+    {
+      "id": "file-syllabus",
+      "account_id": "files-mingyu",
+      "created_at": "2026-08-31T12:00:00-04:00",
+      "updated_at": "2026-08-31T12:00:00-04:00",
+      "history": [
+        {
+          "at": "2026-08-31T12:00:00-04:00",
+          "action": "seeded"
+        }
+      ],
+      "name": "CE 6420 syllabus fall 2026.txt",
+      "parent_id": "folder-courses",
+      "kind": "file",
+      "trashed": false,
+      "versions": [
+        {
+          "number": 1,
+          "asset_id": "syllabus",
+          "at": "2026-08-31T12:00:00-04:00",
+          "source": "Scanned or saved by Mingyu"
+        }
+      ]
+    }
+  ]
+}

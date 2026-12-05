@@ -1,0 +1,4 @@
+Passport (scan, OCR text)
+Type: P    Country code: CHN    Passport No.: EJ5520731
+Surname: CHEN    Given names: MINGYU
+Date of issue: 15 MAR 2021    Date of expiry: 14 MAR 2031

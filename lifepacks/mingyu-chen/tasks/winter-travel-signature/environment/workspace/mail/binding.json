@@ -1,0 +1,199 @@
+{
+  "people": [
+    {
+      "person_id": "person-mingyu",
+      "name": "Mingyu Chen"
+    },
+    {
+      "person_id": "person-mom",
+      "name": "Wang Huifang"
+    },
+    {
+      "person_id": "person-dad",
+      "name": "Chen Jianguo"
+    },
+    {
+      "person_id": "person-jiahao",
+      "name": "Jiahao Lu"
+    },
+    {
+      "person_id": "person-hart",
+      "name": "Linnea Hart"
+    },
+    {
+      "person_id": "person-tomas",
+      "name": "Tomás Ortega"
+    },
+    {
+      "person_id": "person-renata",
+      "name": "Renata Vos"
+    },
+    {
+      "person_id": "person-oren",
+      "name": "Oren Becker"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "mail",
+      "account_id": "mail-mingyu",
+      "owner_person_id": "person-mingyu"
+    },
+    {
+      "app_id": "calendar",
+      "account_id": "calendar-mingyu",
+      "owner_person_id": "person-mingyu"
+    },
+    {
+      "app_id": "notes",
+      "account_id": "notes-mingyu",
+      "owner_person_id": "person-mingyu"
+    },
+    {
+      "app_id": "files",
+      "account_id": "files-mingyu",
+      "owner_person_id": "person-mingyu"
+    },
+    {
+      "app_id": "messages",
+      "account_id": "messages-mingyu",
+      "owner_person_id": "person-mingyu"
+    },
+    {
+      "app_id": "tasks",
+      "account_id": "tasks-mingyu",
+      "owner_person_id": "person-mingyu"
+    },
+    {
+      "app_id": "contacts",
+      "account_id": "contacts-mingyu",
+      "owner_person_id": "person-mingyu"
+    }
+  ],
+  "objects": {
+    "mail": [
+      "m-course-2025-09-02",
+      "m-course-2025-09-04",
+      "m-course-2025-09-09",
+      "m-isss-news-202509",
+      "m-course-2025-09-18",
+      "m-course-2025-09-23",
+      "m-rent-2025-09-25",
+      "m-isss-news-202510",
+      "m-course-2025-10-14",
+      "m-receipt-2025-10-15",
+      "m-receipt-2025-10-16",
+      "m-receipt-2025-10-20",
+      "m-course-2025-10-21",
+      "m-rent-2025-10-25",
+      "m-receipt-2025-10-25",
+      "m-receipt-2025-10-27",
+      "m-course-2025-10-30",
+      "m-course-2025-11-04",
+      "m-course-2025-11-06",
+      "m-course-2025-11-13",
+      "m-isss-news-202511",
+      "m-course-2025-11-18",
+      "m-course-2025-11-20",
+      "m-course-2025-11-25",
+      "m-rent-2025-11-25",
+      "m-receipt-2025-11-25",
+      "m-course-2025-11-27",
+      "m-receipt-2025-12-08",
+      "m-course-2025-12-09",
+      "m-receipt-2025-12-11",
+      "m-isss-news-202512",
+      "m-receipt-2025-12-20",
+      "m-rent-2025-12-25",
+      "m-req-2026-01",
+      "m-isss-2026-01-05",
+      "m-isss-2026-01-06",
+      "m-thanks-2026-01-06",
+      "m-isss-news-202601",
+      "m-course-2026-01-22",
+      "m-rent-2026-01-25",
+      "m-course-2026-01-27",
+      "m-course-2026-01-29",
+      "m-course-2026-02-05",
+      "m-course-2026-02-10",
+      "m-course-2026-02-12",
+      "m-isss-news-202602",
+      "m-course-2026-02-17",
+      "m-course-2026-02-19",
+      "m-course-2026-02-24",
+      "m-rent-2026-02-25",
+      "m-receipt-2026-02-27",
+      "m-receipt-2026-03-02",
+      "m-course-2026-03-03",
+      "m-course-2026-03-05",
+      "m-receipt-2026-03-05",
+      "m-receipt-2026-03-13",
+      "m-isss-news-202603",
+      "m-receipt-2026-03-14",
+      "m-course-2026-03-19",
+      "m-receipt-2026-03-20",
+      "m-rent-2026-03-25",
+      "m-receipt-2026-03-29",
+      "m-course-2026-03-31",
+      "m-course-2026-04-02",
+      "m-course-2026-04-07",
+      "m-course-2026-04-09",
+      "m-cormora-2026-04",
+      "m-course-2026-04-14",
+      "m-isss-news-202604",
+      "m-course-2026-04-16",
+      "m-course-2026-04-21",
+      "m-course-2026-04-23",
+      "m-rent-2026-04-25",
+      "m-receipt-2026-04-25",
+      "m-course-2026-04-28",
+      "m-receipt-2026-04-29",
+      "m-course-2026-04-30",
+      "m-course-2026-05-07",
+      "m-receipt-2026-05-11",
+      "m-receipt-2026-05-13",
+      "m-isss-news-202605",
+      "m-rent-2026-05-25",
+      "m-isss-news-202606",
+      "m-receipt-2026-06-17",
+      "m-rent-2026-06-25",
+      "m-receipt-2026-07-12",
+      "m-isss-news-202607",
+      "m-receipt-2026-07-22",
+      "m-rent-2026-07-25",
+      "m-receipt-2026-07-31",
+      "m-isss-news-202608",
+      "m-rent-2026-08-25",
+      "m-receipt-2026-08-30",
+      "m-course-2026-09-01",
+      "m-receipt-2026-09-02",
+      "m-course-2026-09-03",
+      "m-receipt-2026-09-03",
+      "m-course-2026-09-08",
+      "m-course-2026-09-10",
+      "m-isss-news-202609",
+      "m-course-2026-09-15",
+      "m-course-2026-09-17",
+      "m-course-2026-09-24",
+      "m-rent-2026-09-25",
+      "m-isss-news-202610",
+      "m-receipt-2026-10-16",
+      "m-course-2026-10-20",
+      "m-course-2026-10-22",
+      "m-rent-2026-10-25",
+      "m-course-2026-10-27",
+      "m-course-2026-10-29",
+      "m-course-2026-11-03",
+      "m-receipt-2026-11-05",
+      "m-course-2026-11-12",
+      "m-isss-news-202611",
+      "m-hart-2026-11-18",
+      "m-hart-reply-2026-11-18",
+      "m-receipt-2026-11-23",
+      "m-course-2026-11-24",
+      "m-rent-2026-11-25",
+      "m-cormora-2026-11",
+      "m-isss-2026-12-03"
+    ]
+  }
+}
